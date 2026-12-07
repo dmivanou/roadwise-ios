@@ -1,0 +1,80 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Retired client outputs: keep out of the native iOS repository
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# Local account database and test captures
+.data/
+.impeccable/review/
+.android-build.log
+.metro-native.log
+
+# Cloudflare local state / deployment output
+.wrangler/
+
+# Swift native build products
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Python content/localization tooling
+__pycache__/
+*.pyc
+
+# Local design questionnaire state
+.impeccable/questions/
+
+# Retired local design exploration files
+.impeccable/design-options.json
+.impeccable/mocks/decision/assigned*
+.impeccable/mocks/decision/airport*
+.impeccable/mocks/decision/canon*
+
+# Generated editor-local design state
+.impeccable/
+
+# One-time art render progress and regenerated galleries
+art/city-maps-v8/batch-progress.json
+art/city-maps-v8/build-result.txt

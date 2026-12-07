@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "roadwise-api",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-10-06",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [{ "binding": "DB", "database_name": "roadwise-db", "database_id": "90fce40e-93f4-430f-80c3-b4faaee53d43", "migrations_dir": "cloudflare/migrations" }],
+  "durable_objects": { "bindings": [{ "name": "AUTH_RUNTIME", "class_name": "AuthRuntime" }, { "name": "SOURCE_RUNTIME", "class_name": "SourceRuntime" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AuthRuntime", "SourceRuntime"] }],
+  "triggers": { "crons": ["17 */6 * * *"] },
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "vars": { "ALLOWED_ORIGINS": "http://localhost:19006,http://localhost:8081,http://127.0.0.1:19006,http://127.0.0.1:8081" }
+}

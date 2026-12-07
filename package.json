@@ -1,0 +1,33 @@
+{
+  "name": "roadwise-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "fast-xml-parser": "^5.11.2",
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "miniflare": "^5.20261001.0-alpha",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.147.0"
+  },
+  "scripts": {
+    "rules:sync": "node rules-api/sync.mjs",
+    "rules:api": "node rules-api/server.mjs",
+    "test:rules": "node --test rules-api/*.test.mjs",
+    "test:auth": "node --test auth-api/*.test.mjs",
+    "test": "node --test rules-api/*.test.mjs auth-api/*.test.mjs question-banks/*.test.mjs",
+    "cloud:dev": "wrangler dev --port 8791",
+    "cloud:deploy": "wrangler deploy",
+    "cloud:migrate": "wrangler d1 migrations apply roadwise-db --remote",
+    "test:cloud": "wrangler deploy --dry-run --outdir .wrangler/test && node --test cloudflare/*.test.mjs",
+    "questions:import:pl": "node question-banks/import-poland.mjs",
+    "test:questions": "node --test question-banks/*.test.mjs",
+    "test:native": "swift test --package-path native/Roadwise",
+    "content:check": "python3 native/Roadwise/sync-content.py --check"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

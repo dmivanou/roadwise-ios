@@ -1,0 +1,1209 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A9DB0FDE3C14989EECB4C4 /* Understanding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B8F01B01A8C1CE2638D248 /* Understanding.swift */; };
+		0208CBE8F5AF024B8D8A4D6D /* BankProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3D62C56FF1CF5A31444623 /* BankProgress.swift */; };
+		023F03D31CC712B5B8555370 /* landmark-by-opera-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 09712C7FBEC3BCD5FB972570 /* landmark-by-opera-1.jpg */; };
+		03ECC2943036DD8820BE4CEA /* landmark-ae-frame-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 48075BF908D178F3E25FD36A /* landmark-ae-frame-2.jpg */; };
+		04DE3215B98E02ED271C559D /* route-city-kz.png in Resources */ = {isa = PBXBuildFile; fileRef = 71987B11589273683E99C942 /* route-city-kz.png */; };
+		05681564B3E5D00D5856BBF5 /* UnderstandingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C09673FCAC96CF2716FAC2 /* UnderstandingViews.swift */; };
+		05C64E15B727EC2A83FF3275 /* route-city-pl.png in Resources */ = {isa = PBXBuildFile; fileRef = FB1E8FD5B1AC93907C6FF6C3 /* route-city-pl.png */; };
+		05DD3A287212192039CE391E /* route-car-30.png in Resources */ = {isa = PBXBuildFile; fileRef = 116A3C210464007EB1265CF1 /* route-car-30.png */; };
+		05F36CAA92FC55C05550870F /* journey-ru-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = AC4F0FBBD9622BDC43ED9767 /* journey-ru-v1.png */; };
+		0ADF46FE0D96C4A7E565E083 /* StudyNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6BD0C9F74462B7BA7A346A5 /* StudyNotifications.swift */; };
+		0D37BB38B914EB091767B555 /* understanding-by.json in Resources */ = {isa = PBXBuildFile; fileRef = ADE5EBA895107448FDBAB413 /* understanding-by.json */; };
+		0DF1B9FED1BF015B635CC16B /* AppBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88EB6351D7FF71B832A9771F /* AppBrand.swift */; };
+		11159BBFE6AF8534DC35B5A0 /* route-car-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 1B60259537C6121503F62B9D /* route-car-01.png */; };
+		129D003F7F718CC4CC63253E /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB425E4166C0C182E15C8B01 /* Models.swift */; };
+		157F72829121CBFFB3CBD185 /* landmark-de-cathedral-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4786C95AABEA0F6F15D07CF4 /* landmark-de-cathedral-2.jpg */; };
+		168742344EF8311111988FCE /* question-scenes.json in Resources */ = {isa = PBXBuildFile; fileRef = CB6ACAD989C2355C04F90BB1 /* question-scenes.json */; };
+		18AF4F23B97E4AFCCC797440 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB443E3E2952A125FD5F1497 /* Localization.swift */; };
+		19D0373BAC910BC8ED6DC065 /* country-pl-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = 556D3FD232C9BBEA8A6F9CC8 /* country-pl-landmark-v4.png */; };
+		1AAA8ACA073630F3803C5A01 /* route-city-de.png in Resources */ = {isa = PBXBuildFile; fileRef = D6588B96CC5EC3D3E3406214 /* route-city-de.png */; };
+		1AC9F58D7164D55B7FA88E4C /* auth-scene.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 770C92359C3ABB19EDFFD8E9 /* auth-scene.mp4 */; };
+		1BD29FBE6AC53DBB409CD983 /* route-city-ru.json in Resources */ = {isa = PBXBuildFile; fileRef = 8D80ED22133806CA1A988886 /* route-city-ru.json */; };
+		1C32EE62E09D0FB49BDE01A1 /* landmark-ae-frame-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 92C264AC06C90046631403D8 /* landmark-ae-frame-1.jpg */; };
+		1C57CEFBEE7F2CF797DA6BC9 /* route-car-04.png in Resources */ = {isa = PBXBuildFile; fileRef = B80B2F32E9CC619ED6511563 /* route-car-04.png */; };
+		1CAEB69CBE3E10C8847BA7B4 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14839E0D6EB62E7F43677E0 /* Onboarding.swift */; };
+		204534BF265D6C5CA1AB2674 /* RouteLandmarkSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8987248716EE97411C1701EF /* RouteLandmarkSheet.swift */; };
+		2219A7D89238BC60A4A2FC6D /* question-visual-coverage.json in Resources */ = {isa = PBXBuildFile; fileRef = A8A931C11E69D5AAEB43BFE7 /* question-visual-coverage.json */; };
+		2340415DD19B8037542F8569 /* landmark-pl-cathedral-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9CF620FF32E4EB30C6D8A815 /* landmark-pl-cathedral-1.jpg */; };
+		2343DF299FB7C85305E39245 /* route-car-31.png in Resources */ = {isa = PBXBuildFile; fileRef = B90C03FF802765B6B94A5000 /* route-car-31.png */; };
+		23E85F3ABFC9CB46C6599703 /* LearningHub.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E41C14A39B5B81E016751C /* LearningHub.swift */; };
+		25DDAF17EEF90D5A84BE7C96 /* route-car-28.png in Resources */ = {isa = PBXBuildFile; fileRef = 0AD9A291829B20325E6F8081 /* route-car-28.png */; };
+		29790895B2FD620AC7FA99C2 /* route-car-02.png in Resources */ = {isa = PBXBuildFile; fileRef = 708B60F0431C3BC32B485758 /* route-car-02.png */; };
+		2B1D5D87D57F42C0ABDF072D /* country-by-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = 9DB524873BC47A3A7A87B3CC /* country-by-landmark-v4.png */; };
+		3056C8C811890DA6D1DE3716 /* landmark-kz-bayterek-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 650BE99897FD83C604DBDC09 /* landmark-kz-bayterek-1.jpg */; };
+		32299A53913018FCA5DCB138 /* landmark-ae-sail-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 64E79E493ADB923292AE2AAC /* landmark-ae-sail-1.jpg */; };
+		35D7EBCA3D392395C28909D9 /* understanding-kz.json in Resources */ = {isa = PBXBuildFile; fileRef = D3DB39D2EFA1FAECC4597C4E /* understanding-kz.json */; };
+		35E393334273D60A24CAFB6D /* journey-kz-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = 114B128E2AB1F00A44B9C315 /* journey-kz-v1.png */; };
+		35FD830C97AF9F68349C289B /* VisualCoverage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF59071F724813BC1ED585F4 /* VisualCoverage.swift */; };
+		388BE5DC29060829016ACD03 /* route-car-07.png in Resources */ = {isa = PBXBuildFile; fileRef = 2AD7ACF6C9F965E1D38BE099 /* route-car-07.png */; };
+		38987536B88C7DE78CD64F1E /* DiscoveryExpansionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D8E6824BEE2D0566C74899 /* DiscoveryExpansionViews.swift */; };
+		3A34EE378260C69CB5E9B718 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 66FE876D0984154FCB240A10 /* InfoPlist.strings */; };
+		3B979E46C6715202EAF63452 /* AccountViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 384D5E4539F5078D0A523C08 /* AccountViews.swift */; };
+		3BD927C095EC0DD7A89581D8 /* landmark-uz-chorsu-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E9B33F9FD7A24AB6A9A5A68D /* landmark-uz-chorsu-2.jpg */; };
+		3C6E90F385EC586FCD94C07D /* locale-pl.json in Resources */ = {isa = PBXBuildFile; fileRef = BF1674723048BA20FB292BB1 /* locale-pl.json */; };
+		3C860753FFCBF9A0590E2517 /* BrandWordmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99FF130FBF0EA70DE1771AC /* BrandWordmark.swift */; };
+		3CA4BCA11FBAED740B813298 /* uzbekistan-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = 7DD640A335C36E23B7F6700D /* uzbekistan-b-authored.json */; };
+		3E78EE822CBE79241F271D0B /* landmark-by-hall-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DF779FEC2C520E27F6658BED /* landmark-by-hall-2.jpg */; };
+		3FD56E4D7D55849403F0DD89 /* hazard-scenes.json in Resources */ = {isa = PBXBuildFile; fileRef = 9D74441BAAC343258C3C71D8 /* hazard-scenes.json */; };
+		42BC7EE86D4EB18F32FC2FDD /* source-snapshots.json in Resources */ = {isa = PBXBuildFile; fileRef = C1C0E61B3E447B871FF1CCCC /* source-snapshots.json */; };
+		43CF2051AB5BEF6922691017 /* route-car-29.png in Resources */ = {isa = PBXBuildFile; fileRef = F425FF8213D04CB2EE50849A /* route-car-29.png */; };
+		472AB278623D922DF321418F /* authored-countries.json in Resources */ = {isa = PBXBuildFile; fileRef = 94641349D7719A1E76851E33 /* authored-countries.json */; };
+		4814DDD4D2A25941BE7770BF /* LearningViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D004D41A3632B317EC641743 /* LearningViews.swift */; };
+		482D672FB6E12977FED5CAC9 /* TraceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9345FE5753B6808AED3F25B4 /* TraceViews.swift */; };
+		48365A4900B4B11C2D55A9F2 /* understanding-pl.json in Resources */ = {isa = PBXBuildFile; fileRef = 6E5FA4554273922F2F474351 /* understanding-pl.json */; };
+		48A2BA0E3E84007610EAA31C /* LearningUX.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349D2B173CEA71366B01809F /* LearningUX.swift */; };
+		4B2C77127F17EA07DBA85474 /* landmark-kz-akorda-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0F8CD03D2B8169B3186AA4AF /* landmark-kz-akorda-1.jpg */; };
+		4C2967AF7C0382E18A0080DD /* UnderstandingConditionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5777637355A96B9BCE8E389A /* UnderstandingConditionView.swift */; };
+		4C4A38A544DE5D2992F676F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D462D2420A48C5B0C125C77 /* Assets.xcassets */; };
+		4C56311B77ABF0D30F7BA3E5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30128489CA7197B26A2DF9AE /* Foundation.framework */; };
+		4E56016E85BF18162B25970D /* poland-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = 24CCF18932CF0B936C0412A3 /* poland-b-authored.json */; };
+		50F84DC68C09FABD3CBDDE61 /* landmark-ru-basil-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1664169367CBDF1562EBF9E1 /* landmark-ru-basil-1.jpg */; };
+		51727168D7CA074BDC4D0DA3 /* route-car-23.png in Resources */ = {isa = PBXBuildFile; fileRef = 6D5FCC7DE87CAC25A1C1AD8F /* route-car-23.png */; };
+		51BB5D66D4EAA088C0CA34C7 /* landmark-by-library-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6719EDF492F19E14CFD97E8A /* landmark-by-library-1.jpg */; };
+		537331FEA640FC049108F7A3 /* route-car-21.png in Resources */ = {isa = PBXBuildFile; fileRef = 8623E1FA9614C67E5BB8EB17 /* route-car-21.png */; };
+		5423FF4EE137EFF50E30329A /* journey-gb-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = 660313EDBC85F3E35D5E96F1 /* journey-gb-v1.png */; };
+		54B8B6EBDF10A46AAD251F56 /* landmark-ae-burj-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1BE4C1FF26013E98355948E7 /* landmark-ae-burj-2.jpg */; };
+		5535C049C306D152E39D698E /* route-car-25.png in Resources */ = {isa = PBXBuildFile; fileRef = 854823C53235FDC85B536171 /* route-car-25.png */; };
+		56331BA452D303D9E5160E33 /* landmark-by-opera-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C3076D45022A70F428D2511 /* landmark-by-opera-2.jpg */; };
+		58053F1ECD943A9B0C2DCC7E /* FeatureViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AAA40735C64DF7AC586A2D0 /* FeatureViews.swift */; };
+		58D6A80DF9E8CFFA8552FE54 /* DiscoveryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BCA419997807421B3A276FF /* DiscoveryViews.swift */; };
+		5BFDADE14E2927910BAB5E85 /* britain-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = D84B0E82989BA961711EA438 /* britain-b-authored.json */; };
+		5C2BA081B00D0642292C7CE7 /* launch-first.png in Resources */ = {isa = PBXBuildFile; fileRef = DA094CBFB54A6D79A0D4D700 /* launch-first.png */; };
+		5DF4BDFB8CE81A03915F9815 /* journey-pl-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = 1E911F851E26FD62F1F541D1 /* journey-pl-v1.png */; };
+		5EE9BC1473A0FB0008BF683E /* landmark-uz-hotel-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 02FD3039A252FB94764F7AF0 /* landmark-uz-hotel-2.jpg */; };
+		5F61AB7B61C15FCF4878C447 /* HazardViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 346E60526EC5CD28DEB901B3 /* HazardViews.swift */; };
+		613F31DECC72216743EF9E22 /* FeatureServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5DA4E7B79D84622EE7CC6AE /* FeatureServices.swift */; };
+		62035D0D8CD096C10D913240 /* route-city-uz.json in Resources */ = {isa = PBXBuildFile; fileRef = 6A50C27859622DD4D8F980AA /* route-city-uz.json */; };
+		621EA9D728F963091482F8DE /* route-car-11.png in Resources */ = {isa = PBXBuildFile; fileRef = A4103EAFF9609DDE43DD2118 /* route-car-11.png */; };
+		622F427C25AA7AA0C65556CE /* UnderstandingVisual.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A537537C8FD39B39BD13A4 /* UnderstandingVisual.swift */; };
+		63FD0F7AE49D6CB59BB3C005 /* landmark-us-pyramid-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1ED6CE9E1A3EF37DE26D38E2 /* landmark-us-pyramid-2.jpg */; };
+		65055FA89DDFFD486A5CBB0D /* understanding-gb.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DAB656596BAE268225B0EEB /* understanding-gb.json */; };
+		652FC46FB00AD15C297AC848 /* LearningPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8207139F0FE3A4AEE6DCCE /* LearningPlan.swift */; };
+		67C3906F587EDB84ABFB3E57 /* providers.json in Resources */ = {isa = PBXBuildFile; fileRef = 3D412089F7BB9F89AED1CF40 /* providers.json */; };
+		692218026DD8E763527351F2 /* kazakhstan-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = 6D22AE9DB32552CF6C79C6AC /* kazakhstan-b-authored.json */; };
+		692431F1122F4695E8BFB16E /* landmark-gb-clock-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 99C162F7821AAD6C6C6110FE /* landmark-gb-clock-1.jpg */; };
+		6A7FDFEB9537D21D8DD526B7 /* landmark-ru-spasskaya-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9FABB1F442F54009C2CCBCC7 /* landmark-ru-spasskaya-1.jpg */; };
+		6B1AA20B41A7545DEAC5C6FD /* route-city-ru.png in Resources */ = {isa = PBXBuildFile; fileRef = 899586BC4603D73339BAA061 /* route-city-ru.png */; };
+		6D23B22BC5BC4BDE3EF78424 /* NotebookCloud.swift in Sources */ = {isa = PBXBuildFile; fileRef = C32A92A08C67ED5BA49B485F /* NotebookCloud.swift */; };
+		6D553A7EB442E39CE19FF4C9 /* route-car-13.png in Resources */ = {isa = PBXBuildFile; fileRef = BD4696234063C0FFDEB5FA5D /* route-car-13.png */; };
+		6D55689F035498BA5A526B6A /* SceneTrace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11DF2F834F827F3AD101CDC1 /* SceneTrace.swift */; };
+		6DA43D22DD3DE53A91C9123E /* route-city-uz.png in Resources */ = {isa = PBXBuildFile; fileRef = 120AFF7B5AB75F4B07422CF0 /* route-city-uz.png */; };
+		6EAF5B8AE04649DADBE28741 /* country-kz-lane-v3.png in Resources */ = {isa = PBXBuildFile; fileRef = 5B514FC42C311C172F2DC6A4 /* country-kz-lane-v3.png */; };
+		6F3A8E7EE8069370C6AEAFA7 /* understanding-de.json in Resources */ = {isa = PBXBuildFile; fileRef = BA01223E11889C3A080AEF59 /* understanding-de.json */; };
+		6F592590E60921B0ABDB2653 /* route-city-ae.png in Resources */ = {isa = PBXBuildFile; fileRef = BEA03BB95914940BDE8A9EC7 /* route-city-ae.png */; };
+		6F7B722E296FCA004A16D212 /* route-car-14.png in Resources */ = {isa = PBXBuildFile; fileRef = 94EDD7144FF4CB565E3D99CA /* route-car-14.png */; };
+		718C09904FA1906D04947728 /* LearningRouteScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE40206B430A8CE4F573D02 /* LearningRouteScene.swift */; };
+		7213421603AC7B6AF76A962E /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30806266D307AD9863B6F89 /* Services.swift */; };
+		74721CAD4258FBD32E072F1C /* landmark-gb-bridge-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CDAAF9C5ACB388128AD3B42A /* landmark-gb-bridge-2.jpg */; };
+		753E0E3547134B801C3F975A /* country-gb-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = 0DA85EB8C7C04E814CCBE0EA /* country-gb-landmark-v4.png */; };
+		76FFB5820B09E82B138C2CCD /* belarus-b.json in Resources */ = {isa = PBXBuildFile; fileRef = 3093F189F012D11687C6FFF9 /* belarus-b.json */; };
+		777C3382AEFF27D02DB1FAFC /* StudyGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = D859169ADC21CCD49F7ECB8D /* StudyGoal.swift */; };
+		77E989100669527C5B13A9CA /* route-city-by.png in Resources */ = {isa = PBXBuildFile; fileRef = ADA7336363B2D9B12481D03D /* route-city-by.png */; };
+		782BBF5C513C204DD031CCFF /* route-car-05.png in Resources */ = {isa = PBXBuildFile; fileRef = 3840D883DDCBA69343E3E940 /* route-car-05.png */; };
+		7995B3E1CE3CFA2EEE441B8A /* route-city-by.json in Resources */ = {isa = PBXBuildFile; fileRef = BCD3D6B0B762C427BE0C30F5 /* route-city-by.json */; };
+		7BE7907CAF7549DFABD5771F /* landmark-gb-bridge-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 36BB62B8011C8BDF9A17EB7E /* landmark-gb-bridge-1.jpg */; };
+		7D2F40FB555C0D5E4C82A272 /* germany-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = 8321D5F52D39039B98D71D8A /* germany-b-authored.json */; };
+		7E9C3F6BCE05713541926BB9 /* QuestionVisual.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB66A8F3D1E5177FBDC01625 /* QuestionVisual.swift */; };
+		7EA7AEBF776B7B78C4642D9A /* DiscoveryExpansion.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A2F8FBC35C703C278FCFE3 /* DiscoveryExpansion.swift */; };
+		7F7ECCD0ED1E9BAA4D216877 /* landmark-pl-palace-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 939FC086642B3931A573C8AE /* landmark-pl-palace-2.jpg */; };
+		828516BFC5E101D5EE5BB624 /* landmark-pl-cathedral-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AC9D1DD018C2997BE22503DF /* landmark-pl-cathedral-2.jpg */; };
+		8297247C75BBD32D7D58C8A3 /* route-car-26.png in Resources */ = {isa = PBXBuildFile; fileRef = 2EDD22512ADAEBCC500562EC /* route-car-26.png */; };
+		84EAFB0EDDC4267B16C21161 /* journey-uz-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = B79D2D6EED6EAD4A072D46B3 /* journey-uz-v1.png */; };
+		87C57857DADA94053E860380 /* poland-b.json in Resources */ = {isa = PBXBuildFile; fileRef = A4B530723DE0BE4C499C8EEC /* poland-b.json */; };
+		87EAC7ECB981C1A1EF845B01 /* country-ru-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = 19B1148893E91F2DD61E7685 /* country-ru-landmark-v4.png */; };
+		8881E4877644A37DE0612B70 /* route-car-09.png in Resources */ = {isa = PBXBuildFile; fileRef = A0CAD7755081701C60F34EA4 /* route-car-09.png */; };
+		8897D2C81DF846AA901BC853 /* landmark-uz-khast-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 40640541B5212A5E7782948B /* landmark-uz-khast-1.jpg */; };
+		89C8881B3CBEDA121D717029 /* landmark-ru-basil-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 76B343F91EC20B8242F0602E /* landmark-ru-basil-2.jpg */; };
+		89E1ACEE740778DD5A0F1069 /* landmark-de-cathedral-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 22B7A2A48E96AF6FE8B111FD /* landmark-de-cathedral-1.jpg */; };
+		8D5E8817FDA873219A55DD05 /* route-car-03.png in Resources */ = {isa = PBXBuildFile; fileRef = ABD34636B76D52CD66B97A50 /* route-car-03.png */; };
+		8D75859D90F2B91E119BA7C1 /* germany-module.json in Resources */ = {isa = PBXBuildFile; fileRef = 743CDFB14B4AFF3DEAB7A456 /* germany-module.json */; };
+		8D8345886511F227001E0C61 /* landmark-de-tower-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F21A74F5DE258755AFE209E6 /* landmark-de-tower-2.jpg */; };
+		90FD2EFD3ED8363843A9EFF1 /* RuleGlossary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E84D9C8E9AAC047ECAFB1CF /* RuleGlossary.swift */; };
+		917E97DA096A06B08DC6C0DB /* QuestionScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9B70932AEBD87723D23913 /* QuestionScene.swift */; };
+		92871956B5B8792A7F922783 /* landmark-us-houses-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6104B165C1BD83A416146384 /* landmark-us-houses-1.jpg */; };
+		9298AC4E03BB2378F1CABF1C /* landmark-uz-hotel-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2A863F3C2A14E3AF0DF40FB /* landmark-uz-hotel-1.jpg */; };
+		933084A3CFA88F823C8B8E9B /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = F127071A20835D4FB14E79D3 /* Progress.swift */; };
+		961082976A66D0C0A31663E4 /* PrivacyCurtain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 861BEC878C22EC039A3F3D4C /* PrivacyCurtain.swift */; };
+		96675B744601155FE14FCAAE /* landmark-de-gate-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 10923C34C615F928845908C4 /* landmark-de-gate-2.jpg */; };
+		991EADF7E98471B8AA754EE7 /* poland-b.ru.json in Resources */ = {isa = PBXBuildFile; fileRef = B2A0F8AAA6F49F4432CB85A9 /* poland-b.ru.json */; };
+		99373744AE56036C181412B8 /* landmark-pl-castle-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C275065C0B313CA7EBACD76B /* landmark-pl-castle-2.jpg */; };
+		9A054431A4895329C8C00AAE /* landmark-gb-clock-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B8BC9E62C021259A989D76EE /* landmark-gb-clock-2.jpg */; };
+		9A46347D91D0AD98E32954A5 /* locale-be.json in Resources */ = {isa = PBXBuildFile; fileRef = 33170C44795EF7D906D6F014 /* locale-be.json */; };
+		9BA1F6BAD01638D72291808E /* landmark-ru-bolshoi-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D50FBB879BC29EA48B0C4E1F /* landmark-ru-bolshoi-1.jpg */; };
+		9D47C5568BF40B71AD256304 /* landmark-ae-sail-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ABAF647E0EE3918DC9E98D60 /* landmark-ae-sail-2.jpg */; };
+		9F57652A0563E6AB452561CF /* route-car-20.png in Resources */ = {isa = PBXBuildFile; fileRef = C12B6E93C39A3C4816B98212 /* route-car-20.png */; };
+		A35F8487A201799624F46A61 /* landmark-by-library-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E0630A9E2DA64ABCD6EBE66A /* landmark-by-library-2.jpg */; };
+		A3F6A65079D087358A37D30D /* launch-still.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A0107E72D049D5F12877644 /* launch-still.png */; };
+		A41C09F396D907353D79C298 /* landmark-uz-khast-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 169D1F2949B20141F3C102B3 /* landmark-uz-khast-2.jpg */; };
+		A64FD21B17367446D8AC694A /* route-landmarks.json in Resources */ = {isa = PBXBuildFile; fileRef = 7F7063716B9959D9DDF830C5 /* route-landmarks.json */; };
+		A6B1EE4F122925E8497D2D2B /* landmark-kz-bayterek-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8B616F3E467F8AF98EB19C92 /* landmark-kz-bayterek-2.jpg */; };
+		A7DADC93F131080106ECCF33 /* Discovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A292D9E1801E87AEBA6D63FC /* Discovery.swift */; };
+		A809AD2110D242108648BC44 /* route-city-de.json in Resources */ = {isa = PBXBuildFile; fileRef = FC9A5C8397712109E89D6F42 /* route-city-de.json */; };
+		A91B4C5BAF36D78F284C5321 /* landmark-pl-castle-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5426B8323EE5B11C21317488 /* landmark-pl-castle-1.jpg */; };
+		AAC3465B485BDA66E11F4BBF /* LearningRouteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB637FF7234D900945DB3F2D /* LearningRouteViews.swift */; };
+		AB152ACD5A69F2D8857F3C26 /* landmark-kz-khan-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CE058B13ABDB47C819F1780A /* landmark-kz-khan-1.jpg */; };
+		B05930650FE8ABEAB88EA385 /* route-car-19.png in Resources */ = {isa = PBXBuildFile; fileRef = DDCFDB40A88F593C587143A0 /* route-car-19.png */; };
+		B1690032BB5EEB96238FD6DC /* landmark-kz-khan-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5BA99E3FF6D7FC23381AC94D /* landmark-kz-khan-2.jpg */; };
+		B2992DFD598B34C6D4887A3B /* locale-de.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A20BE0DC25A11491CD0C2E7 /* locale-de.json */; };
+		B3FB0B23C9E868B741F6242E /* ART.md in Resources */ = {isa = PBXBuildFile; fileRef = 5D588AFEE7D47572D434CA89 /* ART.md */; };
+		B4A3B54927EF28DBBC8CB088 /* route-city-gb.json in Resources */ = {isa = PBXBuildFile; fileRef = E799E08792B53264BA39583A /* route-city-gb.json */; };
+		B5D70B2F05AF8E9FB4B4FA67 /* RoadwiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0B8D1A1C895433AED7C48A /* RoadwiseApp.swift */; };
+		B688AF39BABCCC785CE21953 /* JourneyScenes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375FA0EDE1CC4C635C5CEE1E /* JourneyScenes.swift */; };
+		B86F52213143D6ED03AA5F63 /* LearningRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1AC42DC89CF749A03B82DA9 /* LearningRoute.swift */; };
+		BC532C3CA877AA0616E3E0B8 /* landmark-us-houses-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C87BBE9FAC9C6ECCDC3D29D8 /* landmark-us-houses-2.jpg */; };
+		BD40330263FE9CEFF35C125F /* landmark-kz-akorda-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0216B95DBEB4A44446A41D01 /* landmark-kz-akorda-2.jpg */; };
+		C1ED8D28684E91FAA1758A61 /* landmark-ru-bolshoi-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 21745AED6DF6A878873B46DE /* landmark-ru-bolshoi-2.jpg */; };
+		C2C8F42A2BC59FC7180DA503 /* journey-by-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = 368B86ED03561234E54799B3 /* journey-by-v1.png */; };
+		C4290C80530D3FF811DA767C /* NOTICE.md in Resources */ = {isa = PBXBuildFile; fileRef = 2BA611B6BF7BE12DAFA030A7 /* NOTICE.md */; };
+		C537B29825246A19AE616F32 /* route-city-us.json in Resources */ = {isa = PBXBuildFile; fileRef = 48918A1E3CB972422A63B147 /* route-city-us.json */; };
+		C6726905E1787F558044DCC9 /* landmark-de-gate-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 25C0189DA543D59E7D2A2B96 /* landmark-de-gate-1.jpg */; };
+		C6C72D76A25213BEB3CF0E5D /* RoadScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451A0E4741A90A39F50191B9 /* RoadScene.swift */; };
+		C710DF78FB3A8BE35A779AA4 /* route-car-16.png in Resources */ = {isa = PBXBuildFile; fileRef = 7046CCAEC91E4237D79924FE /* route-car-16.png */; };
+		C9F9B1229B97C744F51F5830 /* route-car-00.png in Resources */ = {isa = PBXBuildFile; fileRef = 73673385CB070887E69D389A /* route-car-00.png */; };
+		CAC1ECBF31AF9A644E76B6B9 /* route-city-us.png in Resources */ = {isa = PBXBuildFile; fileRef = 9DAE5D825E5AC3ED3FCD564C /* route-city-us.png */; };
+		CC3021C77D56E9ABAAE93D45 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6BD043430B5D21A383DAC3E /* Preferences.swift */; };
+		CC481E803A89613F77D389FD /* germany-reviewed-sources.json in Resources */ = {isa = PBXBuildFile; fileRef = D7E4A13C419E32352F86759E /* germany-reviewed-sources.json */; };
+		CC7F9D0CD02A6C7BC0C37178 /* landmark-pl-palace-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5423F4DE62C3E45468D2C521 /* landmark-pl-palace-1.jpg */; };
+		CDFBE29C11EF482A5383F763 /* route-car-06.png in Resources */ = {isa = PBXBuildFile; fileRef = 062D49113AFC60FB045BB37A /* route-car-06.png */; };
+		D1FD48BD35061C534A6890CA /* Hazard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B8744CD63E94177DAC0B33 /* Hazard.swift */; };
+		D22106F7E01124C56B379D1D /* route-car-22.png in Resources */ = {isa = PBXBuildFile; fileRef = DE6B0238C9B3C460CD44638C /* route-car-22.png */; };
+		D225286B533D2C51D84C6EF6 /* landmark-de-tower-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 490D5BC29DB5CB87265E634D /* landmark-de-tower-1.jpg */; };
+		D39564833501C3B2EA71E0D3 /* route-car-24.png in Resources */ = {isa = PBXBuildFile; fileRef = 9389C393A97B9F48FB0E4C1B /* route-car-24.png */; };
+		D438F05BD59F2FE7EA3E1675 /* UXReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538BD93111D23398461EF924 /* UXReview.swift */; };
+		D4C37A940030F645C002B095 /* route-car-08.png in Resources */ = {isa = PBXBuildFile; fileRef = 6145614A8730BB4AAB861C9A /* route-car-08.png */; };
+		D588B7821D7DE48535AB2EAF /* locale-uz.json in Resources */ = {isa = PBXBuildFile; fileRef = 905106E2C2ADD59177A65479 /* locale-uz.json */; };
+		D6B7488952EE7546842FD55F /* route-car-12.png in Resources */ = {isa = PBXBuildFile; fileRef = AA1392277B8A7B093A7B736E /* route-car-12.png */; };
+		DBB6D829D57C2F827A9BF150 /* country-uz-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = EEBC329AC41772FF73D8C077 /* country-uz-landmark-v4.png */; };
+		DDC7BFCC87B791CB8972A5A6 /* UnderstandingSpatialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F39676AC0616828A46AA2BE6 /* UnderstandingSpatialView.swift */; };
+		DF7A47ED025268EDC81A86DD /* landmark-us-bridge-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CDAE633A9C779FAEBDB135FA /* landmark-us-bridge-1.jpg */; };
+		E1759E8701DC92523D1D36EA /* landmark-us-pyramid-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7FAAC3546C61F938997A09FF /* landmark-us-pyramid-1.jpg */; };
+		E284733707E90795C20AE177 /* landmark-ru-spasskaya-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F37D2119CA978238FD71FF03 /* landmark-ru-spasskaya-2.jpg */; };
+		E299B12E06FC2338B3ABB8E3 /* landmark-ae-burj-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 12E72B099730C42397987AB8 /* landmark-ae-burj-1.jpg */; };
+		E2A2232326BE554A36264248 /* route-car-10.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E90CE0DFFAA57C96CCE8653 /* route-car-10.png */; };
+		E5045A8BAAAAACC5E1EC8361 /* landmark-us-bridge-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2ED6A09DCA056DD50322B2D8 /* landmark-us-bridge-2.jpg */; };
+		E5C1F1AD777682871F523BBC /* landmark-gb-cathedral-2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2D764210A9ED53CBA071923D /* landmark-gb-cathedral-2.jpg */; };
+		E6F74437FFB46CE0FF7C7FD2 /* route-car-15.png in Resources */ = {isa = PBXBuildFile; fileRef = 09107DE78652D22DACF3B8F5 /* route-car-15.png */; };
+		E71C8593EFA58918DF821BAC /* route-car-18.png in Resources */ = {isa = PBXBuildFile; fileRef = B3141CB4FADEE510B22933DF /* route-car-18.png */; };
+		E76CA2C5DFD1B850F2077BC5 /* route-city-pl.json in Resources */ = {isa = PBXBuildFile; fileRef = 485780BAFD16E1D9F3E40B03 /* route-city-pl.json */; };
+		E7881771F4B5AEBC16C9DCCD /* locale-en.json in Resources */ = {isa = PBXBuildFile; fileRef = 63835540FA499D2635F03D6B /* locale-en.json */; };
+		E7B6EA348D5107B200DC2BBC /* landmark-uz-chorsu-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D7BF72A45C4603D52560F807 /* landmark-uz-chorsu-1.jpg */; };
+		E92A778445E1FF1FCF31C0F4 /* launch-cinematic.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 526C69CA0D9E925296F5BB4D /* launch-cinematic.mp4 */; };
+		ED83697E36A01778DA564EA5 /* understanding-ru.json in Resources */ = {isa = PBXBuildFile; fileRef = EF1B4AE53DB49A582E1E17A2 /* understanding-ru.json */; };
+		EE1699B88CB7EA197D74FCEC /* locale-kk.json in Resources */ = {isa = PBXBuildFile; fileRef = E3E31A69BC8CE2509CCE6347 /* locale-kk.json */; };
+		EFDEFCFB7FAFFFAE21640058 /* country-de-landmark-v4.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C878C6503A268E3C17D5C3B /* country-de-landmark-v4.png */; };
+		F12B279DFBCE3E0EF1F66F5A /* UnderstandingConditionVisual.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0824DFFF854DC54D3473DCBA /* UnderstandingConditionVisual.swift */; };
+		F164FC2D2554B69936773B68 /* UnderstandingSpatialVisual.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F36AAB1707E58A12E3765E2 /* UnderstandingSpatialVisual.swift */; };
+		F5C2AFD5CDB751881508F5F3 /* landmark-by-hall-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 68719BBF35C395CE363D94DA /* landmark-by-hall-1.jpg */; };
+		F688C5394B0A3B6A8A823795 /* russia-b-authored.json in Resources */ = {isa = PBXBuildFile; fileRef = 9896BBA1A3ADD4523FE796BD /* russia-b-authored.json */; };
+		F6CACB7EE5B2AB54A4093131 /* route-car-17.png in Resources */ = {isa = PBXBuildFile; fileRef = 7089292C5A6B7FCF08380D66 /* route-car-17.png */; };
+		F761B71B7B5F66042EF9A35D /* understanding-uz.json in Resources */ = {isa = PBXBuildFile; fileRef = 0C22CC514F4862A14CBD39F5 /* understanding-uz.json */; };
+		F7CAB84B3C720E9C07799ADF /* landmark-gb-cathedral-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 49C77D0A8889146477105210 /* landmark-gb-cathedral-1.jpg */; };
+		F8061ECB6F59D3F8205DE623 /* LearningDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FBE2730BB06ECF6748CAA2 /* LearningDiagramView.swift */; };
+		FB184969C5B034ED812017B0 /* journey-de-v1.png in Resources */ = {isa = PBXBuildFile; fileRef = 5A73E6A8CD253AC3735FBECC /* journey-de-v1.png */; };
+		FC19560135B90BD6BD755055 /* holds.json in Resources */ = {isa = PBXBuildFile; fileRef = 1737253AEA7D753978D39527 /* holds.json */; };
+		FDF66CEE658836F2F8599643 /* route-city-ae.json in Resources */ = {isa = PBXBuildFile; fileRef = 6CED3F5D135FA1CBF09E5ED6 /* route-city-ae.json */; };
+		FE00F5055F2E83A73055AF31 /* auth-scene.png in Resources */ = {isa = PBXBuildFile; fileRef = 0FD8B0465561406F5431341B /* auth-scene.png */; };
+		FE0511024D1E84EE95CCB920 /* route-car-27.png in Resources */ = {isa = PBXBuildFile; fileRef = 1EE587867EAD463E267E390C /* route-car-27.png */; };
+		FE3673A592C4028AEE6DD09C /* CountryLandscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E856242286A0B637298C5CD /* CountryLandscape.swift */; };
+		FE5BD29C0CD80BDD795FBCF5 /* route-city-gb.png in Resources */ = {isa = PBXBuildFile; fileRef = 9F1E141471DA6982C858189A /* route-city-gb.png */; };
+		FF6C2A1962FE18E21732DD90 /* route-city-kz.json in Resources */ = {isa = PBXBuildFile; fileRef = B3F91E377449E9A20AC12CEA /* route-city-kz.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0216B95DBEB4A44446A41D01 /* landmark-kz-akorda-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-akorda-2.jpg"; sourceTree = "<group>"; };
+		02FD3039A252FB94764F7AF0 /* landmark-uz-hotel-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-hotel-2.jpg"; sourceTree = "<group>"; };
+		062D49113AFC60FB045BB37A /* route-car-06.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-06.png"; sourceTree = "<group>"; };
+		0824DFFF854DC54D3473DCBA /* UnderstandingConditionVisual.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingConditionVisual.swift; sourceTree = "<group>"; };
+		09107DE78652D22DACF3B8F5 /* route-car-15.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-15.png"; sourceTree = "<group>"; };
+		09712C7FBEC3BCD5FB972570 /* landmark-by-opera-1.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "landmark-by-opera-1.jpg"; sourceTree = "<group>"; };
+		0AD9A291829B20325E6F8081 /* route-car-28.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-28.png"; sourceTree = "<group>"; };
+		0C22CC514F4862A14CBD39F5 /* understanding-uz.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-uz.json"; sourceTree = "<group>"; };
+		0C878C6503A268E3C17D5C3B /* country-de-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-de-landmark-v4.png"; sourceTree = "<group>"; };
+		0DA85EB8C7C04E814CCBE0EA /* country-gb-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-gb-landmark-v4.png"; sourceTree = "<group>"; };
+		0E856242286A0B637298C5CD /* CountryLandscape.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CountryLandscape.swift; sourceTree = "<group>"; };
+		0E90CE0DFFAA57C96CCE8653 /* route-car-10.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-10.png"; sourceTree = "<group>"; };
+		0F8CD03D2B8169B3186AA4AF /* landmark-kz-akorda-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-akorda-1.jpg"; sourceTree = "<group>"; };
+		0FD8B0465561406F5431341B /* auth-scene.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "auth-scene.png"; sourceTree = "<group>"; };
+		10923C34C615F928845908C4 /* landmark-de-gate-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-gate-2.jpg"; sourceTree = "<group>"; };
+		114B128E2AB1F00A44B9C315 /* journey-kz-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-kz-v1.png"; sourceTree = "<group>"; };
+		116A3C210464007EB1265CF1 /* route-car-30.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-30.png"; sourceTree = "<group>"; };
+		11DF2F834F827F3AD101CDC1 /* SceneTrace.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneTrace.swift; sourceTree = "<group>"; };
+		120AFF7B5AB75F4B07422CF0 /* route-city-uz.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-uz.png"; sourceTree = "<group>"; };
+		12E72B099730C42397987AB8 /* landmark-ae-burj-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-burj-1.jpg"; sourceTree = "<group>"; };
+		1664169367CBDF1562EBF9E1 /* landmark-ru-basil-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-basil-1.jpg"; sourceTree = "<group>"; };
+		169D1F2949B20141F3C102B3 /* landmark-uz-khast-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-khast-2.jpg"; sourceTree = "<group>"; };
+		1737253AEA7D753978D39527 /* holds.json */ = {isa = PBXFileReference; includeInIndex = 1; path = holds.json; sourceTree = "<group>"; };
+		19B1148893E91F2DD61E7685 /* country-ru-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-ru-landmark-v4.png"; sourceTree = "<group>"; };
+		1B60259537C6121503F62B9D /* route-car-01.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-01.png"; sourceTree = "<group>"; };
+		1BE4C1FF26013E98355948E7 /* landmark-ae-burj-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-burj-2.jpg"; sourceTree = "<group>"; };
+		1E911F851E26FD62F1F541D1 /* journey-pl-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-pl-v1.png"; sourceTree = "<group>"; };
+		1ED6CE9E1A3EF37DE26D38E2 /* landmark-us-pyramid-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-pyramid-2.jpg"; sourceTree = "<group>"; };
+		1EE587867EAD463E267E390C /* route-car-27.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-27.png"; sourceTree = "<group>"; };
+		21745AED6DF6A878873B46DE /* landmark-ru-bolshoi-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-bolshoi-2.jpg"; sourceTree = "<group>"; };
+		22B7A2A48E96AF6FE8B111FD /* landmark-de-cathedral-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-cathedral-1.jpg"; sourceTree = "<group>"; };
+		24CCF18932CF0B936C0412A3 /* poland-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "poland-b-authored.json"; sourceTree = "<group>"; };
+		25C0189DA543D59E7D2A2B96 /* landmark-de-gate-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-gate-1.jpg"; sourceTree = "<group>"; };
+		2AD7ACF6C9F965E1D38BE099 /* route-car-07.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-07.png"; sourceTree = "<group>"; };
+		2BA611B6BF7BE12DAFA030A7 /* NOTICE.md */ = {isa = PBXFileReference; includeInIndex = 1; path = NOTICE.md; sourceTree = "<group>"; };
+		2D764210A9ED53CBA071923D /* landmark-gb-cathedral-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-cathedral-2.jpg"; sourceTree = "<group>"; };
+		2ED6A09DCA056DD50322B2D8 /* landmark-us-bridge-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-bridge-2.jpg"; sourceTree = "<group>"; };
+		2EDD22512ADAEBCC500562EC /* route-car-26.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-26.png"; sourceTree = "<group>"; };
+		30128489CA7197B26A2DF9AE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3093F189F012D11687C6FFF9 /* belarus-b.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "belarus-b.json"; sourceTree = "<group>"; };
+		33170C44795EF7D906D6F014 /* locale-be.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-be.json"; sourceTree = "<group>"; };
+		346E60526EC5CD28DEB901B3 /* HazardViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HazardViews.swift; sourceTree = "<group>"; };
+		349D2B173CEA71366B01809F /* LearningUX.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningUX.swift; sourceTree = "<group>"; };
+		368B86ED03561234E54799B3 /* journey-by-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-by-v1.png"; sourceTree = "<group>"; };
+		36BB62B8011C8BDF9A17EB7E /* landmark-gb-bridge-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-bridge-1.jpg"; sourceTree = "<group>"; };
+		375FA0EDE1CC4C635C5CEE1E /* JourneyScenes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JourneyScenes.swift; sourceTree = "<group>"; };
+		3840D883DDCBA69343E3E940 /* route-car-05.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-05.png"; sourceTree = "<group>"; };
+		384D5E4539F5078D0A523C08 /* AccountViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccountViews.swift; sourceTree = "<group>"; };
+		3D412089F7BB9F89AED1CF40 /* providers.json */ = {isa = PBXFileReference; includeInIndex = 1; path = providers.json; sourceTree = "<group>"; };
+		3EE136B514CCC7F381809753 /* de */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		40640541B5212A5E7782948B /* landmark-uz-khast-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-khast-1.jpg"; sourceTree = "<group>"; };
+		451A0E4741A90A39F50191B9 /* RoadScene.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoadScene.swift; sourceTree = "<group>"; };
+		4786C95AABEA0F6F15D07CF4 /* landmark-de-cathedral-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-cathedral-2.jpg"; sourceTree = "<group>"; };
+		48075BF908D178F3E25FD36A /* landmark-ae-frame-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-frame-2.jpg"; sourceTree = "<group>"; };
+		485780BAFD16E1D9F3E40B03 /* route-city-pl.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-pl.json"; sourceTree = "<group>"; };
+		48918A1E3CB972422A63B147 /* route-city-us.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-us.json"; sourceTree = "<group>"; };
+		490D5BC29DB5CB87265E634D /* landmark-de-tower-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-tower-1.jpg"; sourceTree = "<group>"; };
+		49C77D0A8889146477105210 /* landmark-gb-cathedral-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-cathedral-1.jpg"; sourceTree = "<group>"; };
+		4A20BE0DC25A11491CD0C2E7 /* locale-de.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-de.json"; sourceTree = "<group>"; };
+		4C3076D45022A70F428D2511 /* landmark-by-opera-2.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = "landmark-by-opera-2.jpg"; sourceTree = "<group>"; };
+		526C69CA0D9E925296F5BB4D /* launch-cinematic.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "launch-cinematic.mp4"; sourceTree = "<group>"; };
+		538BD93111D23398461EF924 /* UXReview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UXReview.swift; sourceTree = "<group>"; };
+		5423F4DE62C3E45468D2C521 /* landmark-pl-palace-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-palace-1.jpg"; sourceTree = "<group>"; };
+		5426B8323EE5B11C21317488 /* landmark-pl-castle-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-castle-1.jpg"; sourceTree = "<group>"; };
+		556D3FD232C9BBEA8A6F9CC8 /* country-pl-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-pl-landmark-v4.png"; sourceTree = "<group>"; };
+		5777637355A96B9BCE8E389A /* UnderstandingConditionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingConditionView.swift; sourceTree = "<group>"; };
+		5A73E6A8CD253AC3735FBECC /* journey-de-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-de-v1.png"; sourceTree = "<group>"; };
+		5B514FC42C311C172F2DC6A4 /* country-kz-lane-v3.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-kz-lane-v3.png"; sourceTree = "<group>"; };
+		5BA99E3FF6D7FC23381AC94D /* landmark-kz-khan-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-khan-2.jpg"; sourceTree = "<group>"; };
+		5C9B70932AEBD87723D23913 /* QuestionScene.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QuestionScene.swift; sourceTree = "<group>"; };
+		5D588AFEE7D47572D434CA89 /* ART.md */ = {isa = PBXFileReference; includeInIndex = 1; path = ART.md; sourceTree = "<group>"; };
+		5DAB656596BAE268225B0EEB /* understanding-gb.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-gb.json"; sourceTree = "<group>"; };
+		6104B165C1BD83A416146384 /* landmark-us-houses-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-houses-1.jpg"; sourceTree = "<group>"; };
+		6145614A8730BB4AAB861C9A /* route-car-08.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-08.png"; sourceTree = "<group>"; };
+		63835540FA499D2635F03D6B /* locale-en.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-en.json"; sourceTree = "<group>"; };
+		64E79E493ADB923292AE2AAC /* landmark-ae-sail-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-sail-1.jpg"; sourceTree = "<group>"; };
+		650BE99897FD83C604DBDC09 /* landmark-kz-bayterek-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-bayterek-1.jpg"; sourceTree = "<group>"; };
+		660313EDBC85F3E35D5E96F1 /* journey-gb-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-gb-v1.png"; sourceTree = "<group>"; };
+		6719EDF492F19E14CFD97E8A /* landmark-by-library-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-by-library-1.jpg"; sourceTree = "<group>"; };
+		68719BBF35C395CE363D94DA /* landmark-by-hall-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-by-hall-1.jpg"; sourceTree = "<group>"; };
+		69FBE2730BB06ECF6748CAA2 /* LearningDiagramView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningDiagramView.swift; sourceTree = "<group>"; };
+		6A50C27859622DD4D8F980AA /* route-city-uz.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-uz.json"; sourceTree = "<group>"; };
+		6AAA40735C64DF7AC586A2D0 /* FeatureViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FeatureViews.swift; sourceTree = "<group>"; };
+		6AE40206B430A8CE4F573D02 /* LearningRouteScene.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningRouteScene.swift; sourceTree = "<group>"; };
+		6CED3F5D135FA1CBF09E5ED6 /* route-city-ae.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-ae.json"; sourceTree = "<group>"; };
+		6D22AE9DB32552CF6C79C6AC /* kazakhstan-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "kazakhstan-b-authored.json"; sourceTree = "<group>"; };
+		6D5FCC7DE87CAC25A1C1AD8F /* route-car-23.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-23.png"; sourceTree = "<group>"; };
+		6E5FA4554273922F2F474351 /* understanding-pl.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-pl.json"; sourceTree = "<group>"; };
+		6E84D9C8E9AAC047ECAFB1CF /* RuleGlossary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RuleGlossary.swift; sourceTree = "<group>"; };
+		6F36AAB1707E58A12E3765E2 /* UnderstandingSpatialVisual.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingSpatialVisual.swift; sourceTree = "<group>"; };
+		7046CCAEC91E4237D79924FE /* route-car-16.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-16.png"; sourceTree = "<group>"; };
+		7089292C5A6B7FCF08380D66 /* route-car-17.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-17.png"; sourceTree = "<group>"; };
+		708B60F0431C3BC32B485758 /* route-car-02.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-02.png"; sourceTree = "<group>"; };
+		71987B11589273683E99C942 /* route-city-kz.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-kz.png"; sourceTree = "<group>"; };
+		73673385CB070887E69D389A /* route-car-00.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-00.png"; sourceTree = "<group>"; };
+		743CDFB14B4AFF3DEAB7A456 /* germany-module.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "germany-module.json"; sourceTree = "<group>"; };
+		76B343F91EC20B8242F0602E /* landmark-ru-basil-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-basil-2.jpg"; sourceTree = "<group>"; };
+		770C92359C3ABB19EDFFD8E9 /* auth-scene.mp4 */ = {isa = PBXFileReference; includeInIndex = 1; path = "auth-scene.mp4"; sourceTree = "<group>"; };
+		7B808402B709E0990F774813 /* uz */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = uz; path = uz.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		7D462D2420A48C5B0C125C77 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7DD640A335C36E23B7F6700D /* uzbekistan-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "uzbekistan-b-authored.json"; sourceTree = "<group>"; };
+		7F7063716B9959D9DDF830C5 /* route-landmarks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "route-landmarks.json"; sourceTree = "<group>"; };
+		7FAAC3546C61F938997A09FF /* landmark-us-pyramid-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-pyramid-1.jpg"; sourceTree = "<group>"; };
+		81D8E6824BEE2D0566C74899 /* DiscoveryExpansionViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiscoveryExpansionViews.swift; sourceTree = "<group>"; };
+		8321D5F52D39039B98D71D8A /* germany-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "germany-b-authored.json"; sourceTree = "<group>"; };
+		854823C53235FDC85B536171 /* route-car-25.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-25.png"; sourceTree = "<group>"; };
+		861BEC878C22EC039A3F3D4C /* PrivacyCurtain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrivacyCurtain.swift; sourceTree = "<group>"; };
+		8623E1FA9614C67E5BB8EB17 /* route-car-21.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-21.png"; sourceTree = "<group>"; };
+		88EB6351D7FF71B832A9771F /* AppBrand.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppBrand.swift; sourceTree = "<group>"; };
+		8987248716EE97411C1701EF /* RouteLandmarkSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RouteLandmarkSheet.swift; sourceTree = "<group>"; };
+		899586BC4603D73339BAA061 /* route-city-ru.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-ru.png"; sourceTree = "<group>"; };
+		89B8F01B01A8C1CE2638D248 /* Understanding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Understanding.swift; sourceTree = "<group>"; };
+		8B616F3E467F8AF98EB19C92 /* landmark-kz-bayterek-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-bayterek-2.jpg"; sourceTree = "<group>"; };
+		8D80ED22133806CA1A988886 /* route-city-ru.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-ru.json"; sourceTree = "<group>"; };
+		905106E2C2ADD59177A65479 /* locale-uz.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-uz.json"; sourceTree = "<group>"; };
+		92C264AC06C90046631403D8 /* landmark-ae-frame-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-frame-1.jpg"; sourceTree = "<group>"; };
+		9345FE5753B6808AED3F25B4 /* TraceViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TraceViews.swift; sourceTree = "<group>"; };
+		9389C393A97B9F48FB0E4C1B /* route-car-24.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-24.png"; sourceTree = "<group>"; };
+		939FC086642B3931A573C8AE /* landmark-pl-palace-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-palace-2.jpg"; sourceTree = "<group>"; };
+		94641349D7719A1E76851E33 /* authored-countries.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "authored-countries.json"; sourceTree = "<group>"; };
+		94EDD7144FF4CB565E3D99CA /* route-car-14.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-14.png"; sourceTree = "<group>"; };
+		9896BBA1A3ADD4523FE796BD /* russia-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "russia-b-authored.json"; sourceTree = "<group>"; };
+		99C162F7821AAD6C6C6110FE /* landmark-gb-clock-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-clock-1.jpg"; sourceTree = "<group>"; };
+		9A0107E72D049D5F12877644 /* launch-still.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "launch-still.png"; sourceTree = "<group>"; };
+		9BCA419997807421B3A276FF /* DiscoveryViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiscoveryViews.swift; sourceTree = "<group>"; };
+		9CF620FF32E4EB30C6D8A815 /* landmark-pl-cathedral-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-cathedral-1.jpg"; sourceTree = "<group>"; };
+		9D74441BAAC343258C3C71D8 /* hazard-scenes.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "hazard-scenes.json"; sourceTree = "<group>"; };
+		9DAE5D825E5AC3ED3FCD564C /* route-city-us.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-us.png"; sourceTree = "<group>"; };
+		9DB524873BC47A3A7A87B3CC /* country-by-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-by-landmark-v4.png"; sourceTree = "<group>"; };
+		9F1E141471DA6982C858189A /* route-city-gb.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-gb.png"; sourceTree = "<group>"; };
+		9FABB1F442F54009C2CCBCC7 /* landmark-ru-spasskaya-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-spasskaya-1.jpg"; sourceTree = "<group>"; };
+		A0CAD7755081701C60F34EA4 /* route-car-09.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-09.png"; sourceTree = "<group>"; };
+		A0CF393C60666163E980442F /* Roadwise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Roadwise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A292D9E1801E87AEBA6D63FC /* Discovery.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Discovery.swift; sourceTree = "<group>"; };
+		A30806266D307AD9863B6F89 /* Services.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		A3A2F8FBC35C703C278FCFE3 /* DiscoveryExpansion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiscoveryExpansion.swift; sourceTree = "<group>"; };
+		A4103EAFF9609DDE43DD2118 /* route-car-11.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-11.png"; sourceTree = "<group>"; };
+		A4B530723DE0BE4C499C8EEC /* poland-b.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "poland-b.json"; sourceTree = "<group>"; };
+		A8A931C11E69D5AAEB43BFE7 /* question-visual-coverage.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "question-visual-coverage.json"; sourceTree = "<group>"; };
+		AA1392277B8A7B093A7B736E /* route-car-12.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-12.png"; sourceTree = "<group>"; };
+		AB637FF7234D900945DB3F2D /* LearningRouteViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningRouteViews.swift; sourceTree = "<group>"; };
+		ABAF647E0EE3918DC9E98D60 /* landmark-ae-sail-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ae-sail-2.jpg"; sourceTree = "<group>"; };
+		ABD34636B76D52CD66B97A50 /* route-car-03.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-03.png"; sourceTree = "<group>"; };
+		AC4F0FBBD9622BDC43ED9767 /* journey-ru-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-ru-v1.png"; sourceTree = "<group>"; };
+		AC9D1DD018C2997BE22503DF /* landmark-pl-cathedral-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-cathedral-2.jpg"; sourceTree = "<group>"; };
+		ADA7336363B2D9B12481D03D /* route-city-by.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-by.png"; sourceTree = "<group>"; };
+		ADE5EBA895107448FDBAB413 /* understanding-by.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-by.json"; sourceTree = "<group>"; };
+		B2A0F8AAA6F49F4432CB85A9 /* poland-b.ru.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "poland-b.ru.json"; sourceTree = "<group>"; };
+		B3141CB4FADEE510B22933DF /* route-car-18.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-18.png"; sourceTree = "<group>"; };
+		B3F91E377449E9A20AC12CEA /* route-city-kz.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-kz.json"; sourceTree = "<group>"; };
+		B660666848429E55750764C4 /* pl */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B6A647A54F1F6E80FA014EC0 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B6BD043430B5D21A383DAC3E /* Preferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		B79D2D6EED6EAD4A072D46B3 /* journey-uz-v1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "journey-uz-v1.png"; sourceTree = "<group>"; };
+		B80B2F32E9CC619ED6511563 /* route-car-04.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-04.png"; sourceTree = "<group>"; };
+		B8BC9E62C021259A989D76EE /* landmark-gb-clock-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-clock-2.jpg"; sourceTree = "<group>"; };
+		B90C03FF802765B6B94A5000 /* route-car-31.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-31.png"; sourceTree = "<group>"; };
+		B99FF130FBF0EA70DE1771AC /* BrandWordmark.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BrandWordmark.swift; sourceTree = "<group>"; };
+		BA01223E11889C3A080AEF59 /* understanding-de.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-de.json"; sourceTree = "<group>"; };
+		BB425E4166C0C182E15C8B01 /* Models.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BCD3D6B0B762C427BE0C30F5 /* route-city-by.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-by.json"; sourceTree = "<group>"; };
+		BD4696234063C0FFDEB5FA5D /* route-car-13.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-13.png"; sourceTree = "<group>"; };
+		BEA03BB95914940BDE8A9EC7 /* route-city-ae.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-ae.png"; sourceTree = "<group>"; };
+		BF1674723048BA20FB292BB1 /* locale-pl.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-pl.json"; sourceTree = "<group>"; };
+		C0C09673FCAC96CF2716FAC2 /* UnderstandingViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingViews.swift; sourceTree = "<group>"; };
+		C12B6E93C39A3C4816B98212 /* route-car-20.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-20.png"; sourceTree = "<group>"; };
+		C1AC42DC89CF749A03B82DA9 /* LearningRoute.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningRoute.swift; sourceTree = "<group>"; };
+		C1C0E61B3E447B871FF1CCCC /* source-snapshots.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "source-snapshots.json"; sourceTree = "<group>"; };
+		C275065C0B313CA7EBACD76B /* landmark-pl-castle-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-pl-castle-2.jpg"; sourceTree = "<group>"; };
+		C2A863F3C2A14E3AF0DF40FB /* landmark-uz-hotel-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-hotel-1.jpg"; sourceTree = "<group>"; };
+		C32A92A08C67ED5BA49B485F /* NotebookCloud.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotebookCloud.swift; sourceTree = "<group>"; };
+		C3A537537C8FD39B39BD13A4 /* UnderstandingVisual.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingVisual.swift; sourceTree = "<group>"; };
+		C87BBE9FAC9C6ECCDC3D29D8 /* landmark-us-houses-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-houses-2.jpg"; sourceTree = "<group>"; };
+		CB6ACAD989C2355C04F90BB1 /* question-scenes.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "question-scenes.json"; sourceTree = "<group>"; };
+		CDAAF9C5ACB388128AD3B42A /* landmark-gb-bridge-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-gb-bridge-2.jpg"; sourceTree = "<group>"; };
+		CDAE633A9C779FAEBDB135FA /* landmark-us-bridge-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-us-bridge-1.jpg"; sourceTree = "<group>"; };
+		CE058B13ABDB47C819F1780A /* landmark-kz-khan-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-kz-khan-1.jpg"; sourceTree = "<group>"; };
+		D004D41A3632B317EC641743 /* LearningViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningViews.swift; sourceTree = "<group>"; };
+		D3DB39D2EFA1FAECC4597C4E /* understanding-kz.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-kz.json"; sourceTree = "<group>"; };
+		D50FBB879BC29EA48B0C4E1F /* landmark-ru-bolshoi-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-bolshoi-1.jpg"; sourceTree = "<group>"; };
+		D6588B96CC5EC3D3E3406214 /* route-city-de.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-de.png"; sourceTree = "<group>"; };
+		D6E41C14A39B5B81E016751C /* LearningHub.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningHub.swift; sourceTree = "<group>"; };
+		D7BF72A45C4603D52560F807 /* landmark-uz-chorsu-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-chorsu-1.jpg"; sourceTree = "<group>"; };
+		D7E4A13C419E32352F86759E /* germany-reviewed-sources.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "germany-reviewed-sources.json"; sourceTree = "<group>"; };
+		D84B0E82989BA961711EA438 /* britain-b-authored.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "britain-b-authored.json"; sourceTree = "<group>"; };
+		D859169ADC21CCD49F7ECB8D /* StudyGoal.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyGoal.swift; sourceTree = "<group>"; };
+		DA094CBFB54A6D79A0D4D700 /* launch-first.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "launch-first.png"; sourceTree = "<group>"; };
+		DB443E3E2952A125FD5F1497 /* Localization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		DDCFDB40A88F593C587143A0 /* route-car-19.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-19.png"; sourceTree = "<group>"; };
+		DE15271BE9E1FD95A5EE7AFC /* ru */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		DE6B0238C9B3C460CD44638C /* route-car-22.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-22.png"; sourceTree = "<group>"; };
+		DF779FEC2C520E27F6658BED /* landmark-by-hall-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-by-hall-2.jpg"; sourceTree = "<group>"; };
+		E0630A9E2DA64ABCD6EBE66A /* landmark-by-library-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-by-library-2.jpg"; sourceTree = "<group>"; };
+		E24139B25C1294A0B84CCC9D /* be */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = be; path = be.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		E3E31A69BC8CE2509CCE6347 /* locale-kk.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "locale-kk.json"; sourceTree = "<group>"; };
+		E50B5D1269612AA249CC812E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E5DA4E7B79D84622EE7CC6AE /* FeatureServices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FeatureServices.swift; sourceTree = "<group>"; };
+		E799E08792B53264BA39583A /* route-city-gb.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-gb.json"; sourceTree = "<group>"; };
+		E9B33F9FD7A24AB6A9A5A68D /* landmark-uz-chorsu-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-uz-chorsu-2.jpg"; sourceTree = "<group>"; };
+		EE0B8D1A1C895433AED7C48A /* RoadwiseApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoadwiseApp.swift; sourceTree = "<group>"; };
+		EEBC329AC41772FF73D8C077 /* country-uz-landmark-v4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "country-uz-landmark-v4.png"; sourceTree = "<group>"; };
+		EF1B4AE53DB49A582E1E17A2 /* understanding-ru.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "understanding-ru.json"; sourceTree = "<group>"; };
+		EF59071F724813BC1ED585F4 /* VisualCoverage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VisualCoverage.swift; sourceTree = "<group>"; };
+		F127071A20835D4FB14E79D3 /* Progress.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Progress.swift; sourceTree = "<group>"; };
+		F14839E0D6EB62E7F43677E0 /* Onboarding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		F21A74F5DE258755AFE209E6 /* landmark-de-tower-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-de-tower-2.jpg"; sourceTree = "<group>"; };
+		F37D2119CA978238FD71FF03 /* landmark-ru-spasskaya-2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "landmark-ru-spasskaya-2.jpg"; sourceTree = "<group>"; };
+		F39676AC0616828A46AA2BE6 /* UnderstandingSpatialView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnderstandingSpatialView.swift; sourceTree = "<group>"; };
+		F425FF8213D04CB2EE50849A /* route-car-29.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-car-29.png"; sourceTree = "<group>"; };
+		F6BD0C9F74462B7BA7A346A5 /* StudyNotifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StudyNotifications.swift; sourceTree = "<group>"; };
+		F7B8744CD63E94177DAC0B33 /* Hazard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Hazard.swift; sourceTree = "<group>"; };
+		FB1E8FD5B1AC93907C6FF6C3 /* route-city-pl.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "route-city-pl.png"; sourceTree = "<group>"; };
+		FB66A8F3D1E5177FBDC01625 /* QuestionVisual.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QuestionVisual.swift; sourceTree = "<group>"; };
+		FC8207139F0FE3A4AEE6DCCE /* LearningPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LearningPlan.swift; sourceTree = "<group>"; };
+		FC9A5C8397712109E89D6F42 /* route-city-de.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "route-city-de.json"; sourceTree = "<group>"; };
+		FD1C86A2FA0B03722A0F36C5 /* kk */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = kk; path = kk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		FE3D62C56FF1CF5A31444623 /* BankProgress.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankProgress.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B0FC3D854B9CB43E7CE00967 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C56311B77ABF0D30F7BA3E5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E4D78279CFD607190BE888A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				384D5E4539F5078D0A523C08 /* AccountViews.swift */,
+				0E856242286A0B637298C5CD /* CountryLandscape.swift */,
+				81D8E6824BEE2D0566C74899 /* DiscoveryExpansionViews.swift */,
+				9BCA419997807421B3A276FF /* DiscoveryViews.swift */,
+				E5DA4E7B79D84622EE7CC6AE /* FeatureServices.swift */,
+				6AAA40735C64DF7AC586A2D0 /* FeatureViews.swift */,
+				346E60526EC5CD28DEB901B3 /* HazardViews.swift */,
+				375FA0EDE1CC4C635C5CEE1E /* JourneyScenes.swift */,
+				69FBE2730BB06ECF6748CAA2 /* LearningDiagramView.swift */,
+				D6E41C14A39B5B81E016751C /* LearningHub.swift */,
+				6AE40206B430A8CE4F573D02 /* LearningRouteScene.swift */,
+				AB637FF7234D900945DB3F2D /* LearningRouteViews.swift */,
+				D004D41A3632B317EC641743 /* LearningViews.swift */,
+				C32A92A08C67ED5BA49B485F /* NotebookCloud.swift */,
+				F14839E0D6EB62E7F43677E0 /* Onboarding.swift */,
+				861BEC878C22EC039A3F3D4C /* PrivacyCurtain.swift */,
+				5C9B70932AEBD87723D23913 /* QuestionScene.swift */,
+				451A0E4741A90A39F50191B9 /* RoadScene.swift */,
+				EE0B8D1A1C895433AED7C48A /* RoadwiseApp.swift */,
+				6E84D9C8E9AAC047ECAFB1CF /* RuleGlossary.swift */,
+				A30806266D307AD9863B6F89 /* Services.swift */,
+				F6BD0C9F74462B7BA7A346A5 /* StudyNotifications.swift */,
+				9345FE5753B6808AED3F25B4 /* TraceViews.swift */,
+				538BD93111D23398461EF924 /* UXReview.swift */,
+				C0C09673FCAC96CF2716FAC2 /* UnderstandingViews.swift */,
+				B99FF130FBF0EA70DE1771AC /* BrandWordmark.swift */,
+				8987248716EE97411C1701EF /* RouteLandmarkSheet.swift */,
+				F39676AC0616828A46AA2BE6 /* UnderstandingSpatialView.swift */,
+				5777637355A96B9BCE8E389A /* UnderstandingConditionView.swift */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1DDDA027A0FB30F963AE14FB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FE3D62C56FF1CF5A31444623 /* BankProgress.swift */,
+				A292D9E1801E87AEBA6D63FC /* Discovery.swift */,
+				A3A2F8FBC35C703C278FCFE3 /* DiscoveryExpansion.swift */,
+				F7B8744CD63E94177DAC0B33 /* Hazard.swift */,
+				FC8207139F0FE3A4AEE6DCCE /* LearningPlan.swift */,
+				C1AC42DC89CF749A03B82DA9 /* LearningRoute.swift */,
+				349D2B173CEA71366B01809F /* LearningUX.swift */,
+				DB443E3E2952A125FD5F1497 /* Localization.swift */,
+				BB425E4166C0C182E15C8B01 /* Models.swift */,
+				B6BD043430B5D21A383DAC3E /* Preferences.swift */,
+				F127071A20835D4FB14E79D3 /* Progress.swift */,
+				FB66A8F3D1E5177FBDC01625 /* QuestionVisual.swift */,
+				11DF2F834F827F3AD101CDC1 /* SceneTrace.swift */,
+				D859169ADC21CCD49F7ECB8D /* StudyGoal.swift */,
+				89B8F01B01A8C1CE2638D248 /* Understanding.swift */,
+				EF59071F724813BC1ED585F4 /* VisualCoverage.swift */,
+				88EB6351D7FF71B832A9771F /* AppBrand.swift */,
+				C3A537537C8FD39B39BD13A4 /* UnderstandingVisual.swift */,
+				6F36AAB1707E58A12E3765E2 /* UnderstandingSpatialVisual.swift */,
+				0824DFFF854DC54D3473DCBA /* UnderstandingConditionVisual.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3163F717CFA89C1A3584AFF7 = {
+			isa = PBXGroup;
+			children = (
+				41622F9F85D7411EA8580198 /* Products */,
+				D1A07AECB0DE79198D78A897 /* Frameworks */,
+				0E4D78279CFD607190BE888A /* Sources */,
+				1DDDA027A0FB30F963AE14FB /* Core */,
+				6E421BC58B238B1F7B558030 /* Resources */,
+				7D462D2420A48C5B0C125C77 /* Assets.xcassets */,
+				E50B5D1269612AA249CC812E /* Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		41622F9F85D7411EA8580198 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0CF393C60666163E980442F /* Roadwise.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E421BC58B238B1F7B558030 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5D588AFEE7D47572D434CA89 /* ART.md */,
+				2BA611B6BF7BE12DAFA030A7 /* NOTICE.md */,
+				770C92359C3ABB19EDFFD8E9 /* auth-scene.mp4 */,
+				0FD8B0465561406F5431341B /* auth-scene.png */,
+				94641349D7719A1E76851E33 /* authored-countries.json */,
+				3093F189F012D11687C6FFF9 /* belarus-b.json */,
+				D84B0E82989BA961711EA438 /* britain-b-authored.json */,
+				9DB524873BC47A3A7A87B3CC /* country-by-landmark-v4.png */,
+				0C878C6503A268E3C17D5C3B /* country-de-landmark-v4.png */,
+				0DA85EB8C7C04E814CCBE0EA /* country-gb-landmark-v4.png */,
+				5B514FC42C311C172F2DC6A4 /* country-kz-lane-v3.png */,
+				556D3FD232C9BBEA8A6F9CC8 /* country-pl-landmark-v4.png */,
+				19B1148893E91F2DD61E7685 /* country-ru-landmark-v4.png */,
+				EEBC329AC41772FF73D8C077 /* country-uz-landmark-v4.png */,
+				8321D5F52D39039B98D71D8A /* germany-b-authored.json */,
+				743CDFB14B4AFF3DEAB7A456 /* germany-module.json */,
+				D7E4A13C419E32352F86759E /* germany-reviewed-sources.json */,
+				9D74441BAAC343258C3C71D8 /* hazard-scenes.json */,
+				1737253AEA7D753978D39527 /* holds.json */,
+				368B86ED03561234E54799B3 /* journey-by-v1.png */,
+				5A73E6A8CD253AC3735FBECC /* journey-de-v1.png */,
+				660313EDBC85F3E35D5E96F1 /* journey-gb-v1.png */,
+				114B128E2AB1F00A44B9C315 /* journey-kz-v1.png */,
+				1E911F851E26FD62F1F541D1 /* journey-pl-v1.png */,
+				AC4F0FBBD9622BDC43ED9767 /* journey-ru-v1.png */,
+				B79D2D6EED6EAD4A072D46B3 /* journey-uz-v1.png */,
+				6D22AE9DB32552CF6C79C6AC /* kazakhstan-b-authored.json */,
+				526C69CA0D9E925296F5BB4D /* launch-cinematic.mp4 */,
+				DA094CBFB54A6D79A0D4D700 /* launch-first.png */,
+				9A0107E72D049D5F12877644 /* launch-still.png */,
+				33170C44795EF7D906D6F014 /* locale-be.json */,
+				4A20BE0DC25A11491CD0C2E7 /* locale-de.json */,
+				63835540FA499D2635F03D6B /* locale-en.json */,
+				E3E31A69BC8CE2509CCE6347 /* locale-kk.json */,
+				BF1674723048BA20FB292BB1 /* locale-pl.json */,
+				905106E2C2ADD59177A65479 /* locale-uz.json */,
+				24CCF18932CF0B936C0412A3 /* poland-b-authored.json */,
+				A4B530723DE0BE4C499C8EEC /* poland-b.json */,
+				B2A0F8AAA6F49F4432CB85A9 /* poland-b.ru.json */,
+				3D412089F7BB9F89AED1CF40 /* providers.json */,
+				CB6ACAD989C2355C04F90BB1 /* question-scenes.json */,
+				A8A931C11E69D5AAEB43BFE7 /* question-visual-coverage.json */,
+				73673385CB070887E69D389A /* route-car-00.png */,
+				1B60259537C6121503F62B9D /* route-car-01.png */,
+				708B60F0431C3BC32B485758 /* route-car-02.png */,
+				ABD34636B76D52CD66B97A50 /* route-car-03.png */,
+				B80B2F32E9CC619ED6511563 /* route-car-04.png */,
+				3840D883DDCBA69343E3E940 /* route-car-05.png */,
+				062D49113AFC60FB045BB37A /* route-car-06.png */,
+				2AD7ACF6C9F965E1D38BE099 /* route-car-07.png */,
+				6145614A8730BB4AAB861C9A /* route-car-08.png */,
+				A0CAD7755081701C60F34EA4 /* route-car-09.png */,
+				0E90CE0DFFAA57C96CCE8653 /* route-car-10.png */,
+				A4103EAFF9609DDE43DD2118 /* route-car-11.png */,
+				AA1392277B8A7B093A7B736E /* route-car-12.png */,
+				BD4696234063C0FFDEB5FA5D /* route-car-13.png */,
+				94EDD7144FF4CB565E3D99CA /* route-car-14.png */,
+				09107DE78652D22DACF3B8F5 /* route-car-15.png */,
+				7046CCAEC91E4237D79924FE /* route-car-16.png */,
+				7089292C5A6B7FCF08380D66 /* route-car-17.png */,
+				B3141CB4FADEE510B22933DF /* route-car-18.png */,
+				DDCFDB40A88F593C587143A0 /* route-car-19.png */,
+				C12B6E93C39A3C4816B98212 /* route-car-20.png */,
+				8623E1FA9614C67E5BB8EB17 /* route-car-21.png */,
+				DE6B0238C9B3C460CD44638C /* route-car-22.png */,
+				6D5FCC7DE87CAC25A1C1AD8F /* route-car-23.png */,
+				9389C393A97B9F48FB0E4C1B /* route-car-24.png */,
+				854823C53235FDC85B536171 /* route-car-25.png */,
+				2EDD22512ADAEBCC500562EC /* route-car-26.png */,
+				1EE587867EAD463E267E390C /* route-car-27.png */,
+				0AD9A291829B20325E6F8081 /* route-car-28.png */,
+				F425FF8213D04CB2EE50849A /* route-car-29.png */,
+				116A3C210464007EB1265CF1 /* route-car-30.png */,
+				B90C03FF802765B6B94A5000 /* route-car-31.png */,
+				FC9A5C8397712109E89D6F42 /* route-city-de.json */,
+				D6588B96CC5EC3D3E3406214 /* route-city-de.png */,
+				9896BBA1A3ADD4523FE796BD /* russia-b-authored.json */,
+				C1C0E61B3E447B871FF1CCCC /* source-snapshots.json */,
+				ADE5EBA895107448FDBAB413 /* understanding-by.json */,
+				BA01223E11889C3A080AEF59 /* understanding-de.json */,
+				5DAB656596BAE268225B0EEB /* understanding-gb.json */,
+				D3DB39D2EFA1FAECC4597C4E /* understanding-kz.json */,
+				6E5FA4554273922F2F474351 /* understanding-pl.json */,
+				EF1B4AE53DB49A582E1E17A2 /* understanding-ru.json */,
+				0C22CC514F4862A14CBD39F5 /* understanding-uz.json */,
+				7DD640A335C36E23B7F6700D /* uzbekistan-b-authored.json */,
+				66FE876D0984154FCB240A10 /* InfoPlist.strings */,
+				ADA7336363B2D9B12481D03D /* route-city-by.png */,
+				BCD3D6B0B762C427BE0C30F5 /* route-city-by.json */,
+				71987B11589273683E99C942 /* route-city-kz.png */,
+				B3F91E377449E9A20AC12CEA /* route-city-kz.json */,
+				FB1E8FD5B1AC93907C6FF6C3 /* route-city-pl.png */,
+				485780BAFD16E1D9F3E40B03 /* route-city-pl.json */,
+				9F1E141471DA6982C858189A /* route-city-gb.png */,
+				E799E08792B53264BA39583A /* route-city-gb.json */,
+				899586BC4603D73339BAA061 /* route-city-ru.png */,
+				8D80ED22133806CA1A988886 /* route-city-ru.json */,
+				120AFF7B5AB75F4B07422CF0 /* route-city-uz.png */,
+				6A50C27859622DD4D8F980AA /* route-city-uz.json */,
+				BEA03BB95914940BDE8A9EC7 /* route-city-ae.png */,
+				6CED3F5D135FA1CBF09E5ED6 /* route-city-ae.json */,
+				9DAE5D825E5AC3ED3FCD564C /* route-city-us.png */,
+				48918A1E3CB972422A63B147 /* route-city-us.json */,
+				7F7063716B9959D9DDF830C5 /* route-landmarks.json */,
+				25C0189DA543D59E7D2A2B96 /* landmark-de-gate-1.jpg */,
+				10923C34C615F928845908C4 /* landmark-de-gate-2.jpg */,
+				490D5BC29DB5CB87265E634D /* landmark-de-tower-1.jpg */,
+				F21A74F5DE258755AFE209E6 /* landmark-de-tower-2.jpg */,
+				22B7A2A48E96AF6FE8B111FD /* landmark-de-cathedral-1.jpg */,
+				4786C95AABEA0F6F15D07CF4 /* landmark-de-cathedral-2.jpg */,
+				68719BBF35C395CE363D94DA /* landmark-by-hall-1.jpg */,
+				DF779FEC2C520E27F6658BED /* landmark-by-hall-2.jpg */,
+				6719EDF492F19E14CFD97E8A /* landmark-by-library-1.jpg */,
+				E0630A9E2DA64ABCD6EBE66A /* landmark-by-library-2.jpg */,
+				650BE99897FD83C604DBDC09 /* landmark-kz-bayterek-1.jpg */,
+				8B616F3E467F8AF98EB19C92 /* landmark-kz-bayterek-2.jpg */,
+				CE058B13ABDB47C819F1780A /* landmark-kz-khan-1.jpg */,
+				5BA99E3FF6D7FC23381AC94D /* landmark-kz-khan-2.jpg */,
+				0F8CD03D2B8169B3186AA4AF /* landmark-kz-akorda-1.jpg */,
+				0216B95DBEB4A44446A41D01 /* landmark-kz-akorda-2.jpg */,
+				5426B8323EE5B11C21317488 /* landmark-pl-castle-1.jpg */,
+				C275065C0B313CA7EBACD76B /* landmark-pl-castle-2.jpg */,
+				5423F4DE62C3E45468D2C521 /* landmark-pl-palace-1.jpg */,
+				939FC086642B3931A573C8AE /* landmark-pl-palace-2.jpg */,
+				9CF620FF32E4EB30C6D8A815 /* landmark-pl-cathedral-1.jpg */,
+				AC9D1DD018C2997BE22503DF /* landmark-pl-cathedral-2.jpg */,
+				99C162F7821AAD6C6C6110FE /* landmark-gb-clock-1.jpg */,
+				B8BC9E62C021259A989D76EE /* landmark-gb-clock-2.jpg */,
+				49C77D0A8889146477105210 /* landmark-gb-cathedral-1.jpg */,
+				2D764210A9ED53CBA071923D /* landmark-gb-cathedral-2.jpg */,
+				36BB62B8011C8BDF9A17EB7E /* landmark-gb-bridge-1.jpg */,
+				CDAAF9C5ACB388128AD3B42A /* landmark-gb-bridge-2.jpg */,
+				1664169367CBDF1562EBF9E1 /* landmark-ru-basil-1.jpg */,
+				76B343F91EC20B8242F0602E /* landmark-ru-basil-2.jpg */,
+				9FABB1F442F54009C2CCBCC7 /* landmark-ru-spasskaya-1.jpg */,
+				F37D2119CA978238FD71FF03 /* landmark-ru-spasskaya-2.jpg */,
+				D50FBB879BC29EA48B0C4E1F /* landmark-ru-bolshoi-1.jpg */,
+				21745AED6DF6A878873B46DE /* landmark-ru-bolshoi-2.jpg */,
+				40640541B5212A5E7782948B /* landmark-uz-khast-1.jpg */,
+				169D1F2949B20141F3C102B3 /* landmark-uz-khast-2.jpg */,
+				D7BF72A45C4603D52560F807 /* landmark-uz-chorsu-1.jpg */,
+				E9B33F9FD7A24AB6A9A5A68D /* landmark-uz-chorsu-2.jpg */,
+				C2A863F3C2A14E3AF0DF40FB /* landmark-uz-hotel-1.jpg */,
+				02FD3039A252FB94764F7AF0 /* landmark-uz-hotel-2.jpg */,
+				12E72B099730C42397987AB8 /* landmark-ae-burj-1.jpg */,
+				1BE4C1FF26013E98355948E7 /* landmark-ae-burj-2.jpg */,
+				92C264AC06C90046631403D8 /* landmark-ae-frame-1.jpg */,
+				48075BF908D178F3E25FD36A /* landmark-ae-frame-2.jpg */,
+				64E79E493ADB923292AE2AAC /* landmark-ae-sail-1.jpg */,
+				ABAF647E0EE3918DC9E98D60 /* landmark-ae-sail-2.jpg */,
+				6104B165C1BD83A416146384 /* landmark-us-houses-1.jpg */,
+				C87BBE9FAC9C6ECCDC3D29D8 /* landmark-us-houses-2.jpg */,
+				7FAAC3546C61F938997A09FF /* landmark-us-pyramid-1.jpg */,
+				1ED6CE9E1A3EF37DE26D38E2 /* landmark-us-pyramid-2.jpg */,
+				CDAE633A9C779FAEBDB135FA /* landmark-us-bridge-1.jpg */,
+				2ED6A09DCA056DD50322B2D8 /* landmark-us-bridge-2.jpg */,
+				09712C7FBEC3BCD5FB972570 /* landmark-by-opera-1.jpg */,
+				4C3076D45022A70F428D2511 /* landmark-by-opera-2.jpg */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D1A07AECB0DE79198D78A897 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DD6610C61C62D5670AE0A87D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DD6610C61C62D5670AE0A87D /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				30128489CA7197B26A2DF9AE /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		350F61A7A64DA7AD30B3CE4F /* Roadwise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDDDF5394DB1954A020D32CC /* Build configuration list for PBXNativeTarget "Roadwise" */;
+			buildPhases = (
+				8C2DEFFB08A75EE88B71066E /* Sources */,
+				B0FC3D854B9CB43E7CE00967 /* Frameworks */,
+				DC7787887B99E83F0243E47D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Roadwise;
+			productName = Roadwise;
+			productReference = A0CF393C60666163E980442F /* Roadwise.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA6F3195C410E36B02FA02DF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 0FDDDA861D582ECCDF3958E7 /* Build configuration list for PBXProject "Roadwise" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				de,
+				pl,
+				en,
+				kk,
+				uz,
+				be,
+			);
+			mainGroup = 3163F717CFA89C1A3584AFF7;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 41622F9F85D7411EA8580198 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				350F61A7A64DA7AD30B3CE4F /* Roadwise */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC7787887B99E83F0243E47D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3FB0B23C9E868B741F6242E /* ART.md in Resources */,
+				C4290C80530D3FF811DA767C /* NOTICE.md in Resources */,
+				1AC9F58D7164D55B7FA88E4C /* auth-scene.mp4 in Resources */,
+				FE00F5055F2E83A73055AF31 /* auth-scene.png in Resources */,
+				472AB278623D922DF321418F /* authored-countries.json in Resources */,
+				76FFB5820B09E82B138C2CCD /* belarus-b.json in Resources */,
+				5BFDADE14E2927910BAB5E85 /* britain-b-authored.json in Resources */,
+				2B1D5D87D57F42C0ABDF072D /* country-by-landmark-v4.png in Resources */,
+				EFDEFCFB7FAFFFAE21640058 /* country-de-landmark-v4.png in Resources */,
+				753E0E3547134B801C3F975A /* country-gb-landmark-v4.png in Resources */,
+				6EAF5B8AE04649DADBE28741 /* country-kz-lane-v3.png in Resources */,
+				19D0373BAC910BC8ED6DC065 /* country-pl-landmark-v4.png in Resources */,
+				87EAC7ECB981C1A1EF845B01 /* country-ru-landmark-v4.png in Resources */,
+				DBB6D829D57C2F827A9BF150 /* country-uz-landmark-v4.png in Resources */,
+				7D2F40FB555C0D5E4C82A272 /* germany-b-authored.json in Resources */,
+				8D75859D90F2B91E119BA7C1 /* germany-module.json in Resources */,
+				CC481E803A89613F77D389FD /* germany-reviewed-sources.json in Resources */,
+				3FD56E4D7D55849403F0DD89 /* hazard-scenes.json in Resources */,
+				FC19560135B90BD6BD755055 /* holds.json in Resources */,
+				C2C8F42A2BC59FC7180DA503 /* journey-by-v1.png in Resources */,
+				FB184969C5B034ED812017B0 /* journey-de-v1.png in Resources */,
+				5423FF4EE137EFF50E30329A /* journey-gb-v1.png in Resources */,
+				35E393334273D60A24CAFB6D /* journey-kz-v1.png in Resources */,
+				5DF4BDFB8CE81A03915F9815 /* journey-pl-v1.png in Resources */,
+				05F36CAA92FC55C05550870F /* journey-ru-v1.png in Resources */,
+				84EAFB0EDDC4267B16C21161 /* journey-uz-v1.png in Resources */,
+				692218026DD8E763527351F2 /* kazakhstan-b-authored.json in Resources */,
+				E92A778445E1FF1FCF31C0F4 /* launch-cinematic.mp4 in Resources */,
+				5C2BA081B00D0642292C7CE7 /* launch-first.png in Resources */,
+				A3F6A65079D087358A37D30D /* launch-still.png in Resources */,
+				9A46347D91D0AD98E32954A5 /* locale-be.json in Resources */,
+				B2992DFD598B34C6D4887A3B /* locale-de.json in Resources */,
+				E7881771F4B5AEBC16C9DCCD /* locale-en.json in Resources */,
+				EE1699B88CB7EA197D74FCEC /* locale-kk.json in Resources */,
+				3C6E90F385EC586FCD94C07D /* locale-pl.json in Resources */,
+				D588B7821D7DE48535AB2EAF /* locale-uz.json in Resources */,
+				4E56016E85BF18162B25970D /* poland-b-authored.json in Resources */,
+				87C57857DADA94053E860380 /* poland-b.json in Resources */,
+				991EADF7E98471B8AA754EE7 /* poland-b.ru.json in Resources */,
+				67C3906F587EDB84ABFB3E57 /* providers.json in Resources */,
+				168742344EF8311111988FCE /* question-scenes.json in Resources */,
+				2219A7D89238BC60A4A2FC6D /* question-visual-coverage.json in Resources */,
+				C9F9B1229B97C744F51F5830 /* route-car-00.png in Resources */,
+				11159BBFE6AF8534DC35B5A0 /* route-car-01.png in Resources */,
+				29790895B2FD620AC7FA99C2 /* route-car-02.png in Resources */,
+				8D5E8817FDA873219A55DD05 /* route-car-03.png in Resources */,
+				1C57CEFBEE7F2CF797DA6BC9 /* route-car-04.png in Resources */,
+				782BBF5C513C204DD031CCFF /* route-car-05.png in Resources */,
+				CDFBE29C11EF482A5383F763 /* route-car-06.png in Resources */,
+				388BE5DC29060829016ACD03 /* route-car-07.png in Resources */,
+				D4C37A940030F645C002B095 /* route-car-08.png in Resources */,
+				8881E4877644A37DE0612B70 /* route-car-09.png in Resources */,
+				E2A2232326BE554A36264248 /* route-car-10.png in Resources */,
+				621EA9D728F963091482F8DE /* route-car-11.png in Resources */,
+				D6B7488952EE7546842FD55F /* route-car-12.png in Resources */,
+				6D553A7EB442E39CE19FF4C9 /* route-car-13.png in Resources */,
+				6F7B722E296FCA004A16D212 /* route-car-14.png in Resources */,
+				E6F74437FFB46CE0FF7C7FD2 /* route-car-15.png in Resources */,
+				C710DF78FB3A8BE35A779AA4 /* route-car-16.png in Resources */,
+				F6CACB7EE5B2AB54A4093131 /* route-car-17.png in Resources */,
+				E71C8593EFA58918DF821BAC /* route-car-18.png in Resources */,
+				B05930650FE8ABEAB88EA385 /* route-car-19.png in Resources */,
+				9F57652A0563E6AB452561CF /* route-car-20.png in Resources */,
+				537331FEA640FC049108F7A3 /* route-car-21.png in Resources */,
+				D22106F7E01124C56B379D1D /* route-car-22.png in Resources */,
+				51727168D7CA074BDC4D0DA3 /* route-car-23.png in Resources */,
+				D39564833501C3B2EA71E0D3 /* route-car-24.png in Resources */,
+				5535C049C306D152E39D698E /* route-car-25.png in Resources */,
+				8297247C75BBD32D7D58C8A3 /* route-car-26.png in Resources */,
+				FE0511024D1E84EE95CCB920 /* route-car-27.png in Resources */,
+				25DDAF17EEF90D5A84BE7C96 /* route-car-28.png in Resources */,
+				43CF2051AB5BEF6922691017 /* route-car-29.png in Resources */,
+				05DD3A287212192039CE391E /* route-car-30.png in Resources */,
+				2343DF299FB7C85305E39245 /* route-car-31.png in Resources */,
+				A809AD2110D242108648BC44 /* route-city-de.json in Resources */,
+				1AAA8ACA073630F3803C5A01 /* route-city-de.png in Resources */,
+				F688C5394B0A3B6A8A823795 /* russia-b-authored.json in Resources */,
+				42BC7EE86D4EB18F32FC2FDD /* source-snapshots.json in Resources */,
+				0D37BB38B914EB091767B555 /* understanding-by.json in Resources */,
+				6F3A8E7EE8069370C6AEAFA7 /* understanding-de.json in Resources */,
+				65055FA89DDFFD486A5CBB0D /* understanding-gb.json in Resources */,
+				35D7EBCA3D392395C28909D9 /* understanding-kz.json in Resources */,
+				48365A4900B4B11C2D55A9F2 /* understanding-pl.json in Resources */,
+				ED83697E36A01778DA564EA5 /* understanding-ru.json in Resources */,
+				F761B71B7B5F66042EF9A35D /* understanding-uz.json in Resources */,
+				3CA4BCA11FBAED740B813298 /* uzbekistan-b-authored.json in Resources */,
+				3A34EE378260C69CB5E9B718 /* InfoPlist.strings in Resources */,
+				4C4A38A544DE5D2992F676F3 /* Assets.xcassets in Resources */,
+				77E989100669527C5B13A9CA /* route-city-by.png in Resources */,
+				7995B3E1CE3CFA2EEE441B8A /* route-city-by.json in Resources */,
+				04DE3215B98E02ED271C559D /* route-city-kz.png in Resources */,
+				FF6C2A1962FE18E21732DD90 /* route-city-kz.json in Resources */,
+				05C64E15B727EC2A83FF3275 /* route-city-pl.png in Resources */,
+				E76CA2C5DFD1B850F2077BC5 /* route-city-pl.json in Resources */,
+				FE5BD29C0CD80BDD795FBCF5 /* route-city-gb.png in Resources */,
+				B4A3B54927EF28DBBC8CB088 /* route-city-gb.json in Resources */,
+				6B1AA20B41A7545DEAC5C6FD /* route-city-ru.png in Resources */,
+				1BD29FBE6AC53DBB409CD983 /* route-city-ru.json in Resources */,
+				6DA43D22DD3DE53A91C9123E /* route-city-uz.png in Resources */,
+				62035D0D8CD096C10D913240 /* route-city-uz.json in Resources */,
+				6F592590E60921B0ABDB2653 /* route-city-ae.png in Resources */,
+				FDF66CEE658836F2F8599643 /* route-city-ae.json in Resources */,
+				CAC1ECBF31AF9A644E76B6B9 /* route-city-us.png in Resources */,
+				C537B29825246A19AE616F32 /* route-city-us.json in Resources */,
+				A64FD21B17367446D8AC694A /* route-landmarks.json in Resources */,
+				C6726905E1787F558044DCC9 /* landmark-de-gate-1.jpg in Resources */,
+				96675B744601155FE14FCAAE /* landmark-de-gate-2.jpg in Resources */,
+				D225286B533D2C51D84C6EF6 /* landmark-de-tower-1.jpg in Resources */,
+				8D8345886511F227001E0C61 /* landmark-de-tower-2.jpg in Resources */,
+				89E1ACEE740778DD5A0F1069 /* landmark-de-cathedral-1.jpg in Resources */,
+				157F72829121CBFFB3CBD185 /* landmark-de-cathedral-2.jpg in Resources */,
+				F5C2AFD5CDB751881508F5F3 /* landmark-by-hall-1.jpg in Resources */,
+				3E78EE822CBE79241F271D0B /* landmark-by-hall-2.jpg in Resources */,
+				51BB5D66D4EAA088C0CA34C7 /* landmark-by-library-1.jpg in Resources */,
+				A35F8487A201799624F46A61 /* landmark-by-library-2.jpg in Resources */,
+				3056C8C811890DA6D1DE3716 /* landmark-kz-bayterek-1.jpg in Resources */,
+				A6B1EE4F122925E8497D2D2B /* landmark-kz-bayterek-2.jpg in Resources */,
+				AB152ACD5A69F2D8857F3C26 /* landmark-kz-khan-1.jpg in Resources */,
+				B1690032BB5EEB96238FD6DC /* landmark-kz-khan-2.jpg in Resources */,
+				4B2C77127F17EA07DBA85474 /* landmark-kz-akorda-1.jpg in Resources */,
+				BD40330263FE9CEFF35C125F /* landmark-kz-akorda-2.jpg in Resources */,
+				A91B4C5BAF36D78F284C5321 /* landmark-pl-castle-1.jpg in Resources */,
+				99373744AE56036C181412B8 /* landmark-pl-castle-2.jpg in Resources */,
+				CC7F9D0CD02A6C7BC0C37178 /* landmark-pl-palace-1.jpg in Resources */,
+				7F7ECCD0ED1E9BAA4D216877 /* landmark-pl-palace-2.jpg in Resources */,
+				2340415DD19B8037542F8569 /* landmark-pl-cathedral-1.jpg in Resources */,
+				828516BFC5E101D5EE5BB624 /* landmark-pl-cathedral-2.jpg in Resources */,
+				692431F1122F4695E8BFB16E /* landmark-gb-clock-1.jpg in Resources */,
+				9A054431A4895329C8C00AAE /* landmark-gb-clock-2.jpg in Resources */,
+				F7CAB84B3C720E9C07799ADF /* landmark-gb-cathedral-1.jpg in Resources */,
+				E5C1F1AD777682871F523BBC /* landmark-gb-cathedral-2.jpg in Resources */,
+				7BE7907CAF7549DFABD5771F /* landmark-gb-bridge-1.jpg in Resources */,
+				74721CAD4258FBD32E072F1C /* landmark-gb-bridge-2.jpg in Resources */,
+				50F84DC68C09FABD3CBDDE61 /* landmark-ru-basil-1.jpg in Resources */,
+				89C8881B3CBEDA121D717029 /* landmark-ru-basil-2.jpg in Resources */,
+				6A7FDFEB9537D21D8DD526B7 /* landmark-ru-spasskaya-1.jpg in Resources */,
+				E284733707E90795C20AE177 /* landmark-ru-spasskaya-2.jpg in Resources */,
+				9BA1F6BAD01638D72291808E /* landmark-ru-bolshoi-1.jpg in Resources */,
+				C1ED8D28684E91FAA1758A61 /* landmark-ru-bolshoi-2.jpg in Resources */,
+				8897D2C81DF846AA901BC853 /* landmark-uz-khast-1.jpg in Resources */,
+				A41C09F396D907353D79C298 /* landmark-uz-khast-2.jpg in Resources */,
+				E7B6EA348D5107B200DC2BBC /* landmark-uz-chorsu-1.jpg in Resources */,
+				3BD927C095EC0DD7A89581D8 /* landmark-uz-chorsu-2.jpg in Resources */,
+				9298AC4E03BB2378F1CABF1C /* landmark-uz-hotel-1.jpg in Resources */,
+				5EE9BC1473A0FB0008BF683E /* landmark-uz-hotel-2.jpg in Resources */,
+				E299B12E06FC2338B3ABB8E3 /* landmark-ae-burj-1.jpg in Resources */,
+				54B8B6EBDF10A46AAD251F56 /* landmark-ae-burj-2.jpg in Resources */,
+				1C32EE62E09D0FB49BDE01A1 /* landmark-ae-frame-1.jpg in Resources */,
+				03ECC2943036DD8820BE4CEA /* landmark-ae-frame-2.jpg in Resources */,
+				32299A53913018FCA5DCB138 /* landmark-ae-sail-1.jpg in Resources */,
+				9D47C5568BF40B71AD256304 /* landmark-ae-sail-2.jpg in Resources */,
+				92871956B5B8792A7F922783 /* landmark-us-houses-1.jpg in Resources */,
+				BC532C3CA877AA0616E3E0B8 /* landmark-us-houses-2.jpg in Resources */,
+				E1759E8701DC92523D1D36EA /* landmark-us-pyramid-1.jpg in Resources */,
+				63FD0F7AE49D6CB59BB3C005 /* landmark-us-pyramid-2.jpg in Resources */,
+				DF7A47ED025268EDC81A86DD /* landmark-us-bridge-1.jpg in Resources */,
+				E5045A8BAAAAACC5E1EC8361 /* landmark-us-bridge-2.jpg in Resources */,
+				023F03D31CC712B5B8555370 /* landmark-by-opera-1.jpg in Resources */,
+				56331BA452D303D9E5160E33 /* landmark-by-opera-2.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C2DEFFB08A75EE88B71066E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B979E46C6715202EAF63452 /* AccountViews.swift in Sources */,
+				FE3673A592C4028AEE6DD09C /* CountryLandscape.swift in Sources */,
+				38987536B88C7DE78CD64F1E /* DiscoveryExpansionViews.swift in Sources */,
+				58D6A80DF9E8CFFA8552FE54 /* DiscoveryViews.swift in Sources */,
+				613F31DECC72216743EF9E22 /* FeatureServices.swift in Sources */,
+				58053F1ECD943A9B0C2DCC7E /* FeatureViews.swift in Sources */,
+				5F61AB7B61C15FCF4878C447 /* HazardViews.swift in Sources */,
+				B688AF39BABCCC785CE21953 /* JourneyScenes.swift in Sources */,
+				F8061ECB6F59D3F8205DE623 /* LearningDiagramView.swift in Sources */,
+				23E85F3ABFC9CB46C6599703 /* LearningHub.swift in Sources */,
+				718C09904FA1906D04947728 /* LearningRouteScene.swift in Sources */,
+				AAC3465B485BDA66E11F4BBF /* LearningRouteViews.swift in Sources */,
+				4814DDD4D2A25941BE7770BF /* LearningViews.swift in Sources */,
+				6D23B22BC5BC4BDE3EF78424 /* NotebookCloud.swift in Sources */,
+				1CAEB69CBE3E10C8847BA7B4 /* Onboarding.swift in Sources */,
+				961082976A66D0C0A31663E4 /* PrivacyCurtain.swift in Sources */,
+				917E97DA096A06B08DC6C0DB /* QuestionScene.swift in Sources */,
+				C6C72D76A25213BEB3CF0E5D /* RoadScene.swift in Sources */,
+				B5D70B2F05AF8E9FB4B4FA67 /* RoadwiseApp.swift in Sources */,
+				90FD2EFD3ED8363843A9EFF1 /* RuleGlossary.swift in Sources */,
+				7213421603AC7B6AF76A962E /* Services.swift in Sources */,
+				0ADF46FE0D96C4A7E565E083 /* StudyNotifications.swift in Sources */,
+				482D672FB6E12977FED5CAC9 /* TraceViews.swift in Sources */,
+				D438F05BD59F2FE7EA3E1675 /* UXReview.swift in Sources */,
+				05681564B3E5D00D5856BBF5 /* UnderstandingViews.swift in Sources */,
+				0208CBE8F5AF024B8D8A4D6D /* BankProgress.swift in Sources */,
+				A7DADC93F131080106ECCF33 /* Discovery.swift in Sources */,
+				7EA7AEBF776B7B78C4642D9A /* DiscoveryExpansion.swift in Sources */,
+				D1FD48BD35061C534A6890CA /* Hazard.swift in Sources */,
+				652FC46FB00AD15C297AC848 /* LearningPlan.swift in Sources */,
+				B86F52213143D6ED03AA5F63 /* LearningRoute.swift in Sources */,
+				48A2BA0E3E84007610EAA31C /* LearningUX.swift in Sources */,
+				18AF4F23B97E4AFCCC797440 /* Localization.swift in Sources */,
+				129D003F7F718CC4CC63253E /* Models.swift in Sources */,
+				CC3021C77D56E9ABAAE93D45 /* Preferences.swift in Sources */,
+				933084A3CFA88F823C8B8E9B /* Progress.swift in Sources */,
+				7E9C3F6BCE05713541926BB9 /* QuestionVisual.swift in Sources */,
+				6D55689F035498BA5A526B6A /* SceneTrace.swift in Sources */,
+				777C3382AEFF27D02DB1FAFC /* StudyGoal.swift in Sources */,
+				01A9DB0FDE3C14989EECB4C4 /* Understanding.swift in Sources */,
+				35FD830C97AF9F68349C289B /* VisualCoverage.swift in Sources */,
+				0DF1B9FED1BF015B635CC16B /* AppBrand.swift in Sources */,
+				3C860753FFCBF9A0590E2517 /* BrandWordmark.swift in Sources */,
+				204534BF265D6C5CA1AB2674 /* RouteLandmarkSheet.swift in Sources */,
+				622F427C25AA7AA0C65556CE /* UnderstandingVisual.swift in Sources */,
+				F164FC2D2554B69936773B68 /* UnderstandingSpatialVisual.swift in Sources */,
+				DDC7BFCC87B791CB8972A5A6 /* UnderstandingSpatialView.swift in Sources */,
+				F12B279DFBCE3E0EF1F66F5A /* UnderstandingConditionVisual.swift in Sources */,
+				4C2967AF7C0382E18A0080DD /* UnderstandingConditionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		66FE876D0984154FCB240A10 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DE15271BE9E1FD95A5EE7AFC /* ru */,
+				3EE136B514CCC7F381809753 /* de */,
+				B660666848429E55750764C4 /* pl */,
+				B6A647A54F1F6E80FA014EC0 /* en */,
+				FD1C86A2FA0B03722A0F36C5 /* kk */,
+				7B808402B709E0990F774813 /* uz */,
+				E24139B25C1294A0B84CCC9D /* be */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		7789034CAB59AE57881BAADC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		96F70531C77A7749075AEF0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E94F25258D796F9268C3FB50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 38;
+				DEVELOPMENT_TEAM = X5L3RQ5ZUS;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.anonymous.roadwise-app";
+				PRODUCT_NAME = Roadwise;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EDE33B0CCBE28DD36F2E1641 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 38;
+				DEVELOPMENT_TEAM = X5L3RQ5ZUS;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.anonymous.roadwise-app";
+				PRODUCT_NAME = Roadwise;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0FDDDA861D582ECCDF3958E7 /* Build configuration list for PBXProject "Roadwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7789034CAB59AE57881BAADC /* Debug */,
+				96F70531C77A7749075AEF0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDDDF5394DB1954A020D32CC /* Build configuration list for PBXNativeTarget "Roadwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E94F25258D796F9268C3FB50 /* Release */,
+				EDE33B0CCBE28DD36F2E1641 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA6F3195C410E36B02FA02DF /* Project object */;
+}
